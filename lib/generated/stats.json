@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:01:22.911Z",
+  "updatedAt": "2026-11-29T03:01:23.420Z",
   "packages": {
     "blur-score": {
       "monthlyDownloads": 82,
@@ -12,42 +12,42 @@
       "allTimeDownloads": 1382
     },
     "pan-card-validator": {
-      "monthlyDownloads": 73,
+      "monthlyDownloads": 68,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 1257
     },
     "gst-validator": {
-      "monthlyDownloads": 61,
+      "monthlyDownloads": 54,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 1138
     },
     "exif-purge": {
-      "monthlyDownloads": 85,
+      "monthlyDownloads": 82,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 1315
     },
     "photo-hash": {
-      "monthlyDownloads": 90,
+      "monthlyDownloads": 84,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 1291
     },
     "@vjymisal0/upi-link": {
-      "monthlyDownloads": 104,
+      "monthlyDownloads": 103,
       "firstPublished": "2026-09-17",
       "allTimeDownloads": 1261
     },
     "glare-score": {
-      "monthlyDownloads": 86,
+      "monthlyDownloads": 79,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1151
     },
     "pkg-bin-doctor": {
-      "monthlyDownloads": 41,
+      "monthlyDownloads": 37,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 727
     },
     "contrast-score": {
-      "monthlyDownloads": 69,
+      "monthlyDownloads": 68,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1171
     },
@@ -62,42 +62,42 @@
       "allTimeDownloads": 683
     },
     "shadow-score": {
-      "monthlyDownloads": 104,
+      "monthlyDownloads": 98,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1165
     },
     "todo-expiry": {
-      "monthlyDownloads": 37,
+      "monthlyDownloads": 34,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 565
     },
     "upi-validator": {
-      "monthlyDownloads": 143,
+      "monthlyDownloads": 134,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1083
     },
     "rupee-words": {
-      "monthlyDownloads": 90,
+      "monthlyDownloads": 85,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 844
     },
     "skew-score": {
-      "monthlyDownloads": 58,
+      "monthlyDownloads": 54,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 611
     },
     "ifsc-code-validator": {
-      "monthlyDownloads": 50,
+      "monthlyDownloads": 48,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 433
     },
     "indian-vehicle-number": {
-      "monthlyDownloads": 53,
+      "monthlyDownloads": 51,
       "firstPublished": "2026-10-02",
       "allTimeDownloads": 436
     },
     "inkwire": {
-      "monthlyDownloads": 42,
+      "monthlyDownloads": 40,
       "firstPublished": "2026-10-01",
       "allTimeDownloads": 590
     },
@@ -107,22 +107,34 @@
       "allTimeDownloads": 624
     },
     "env-leak-guard": {
-      "monthlyDownloads": 143,
+      "monthlyDownloads": 139,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 560
     },
     "prompt-token-meter": {
-      "monthlyDownloads": 72,
+      "monthlyDownloads": 67,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 456
     },
     "@vjymisal0/agentrules": {
-      "monthlyDownloads": 46,
+      "monthlyDownloads": 44,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 380
     }
   },
   "contributions": [
+    {
+      "repo": "securo-finance/securo",
+      "title": "fix(forecast): deduplicate twice-monthly payroll",
+      "url": "https://github.com/securo-finance/securo/pull/2011",
+      "number": 2011,
+      "date": "2026-11-28",
+      "kind": "fix",
+      "techs": [
+        "Python"
+      ],
+      "auto": true
+    },
     {
       "repo": "reflex-dev/reflex",
       "title": "fix(set): match set cases by their elements and coerce set[...] event args",
