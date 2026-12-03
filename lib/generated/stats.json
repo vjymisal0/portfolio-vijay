@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-03T03:01:20.505Z",
+  "updatedAt": "2026-12-03T15:01:28.480Z",
   "packages": {
     "blur-score": {
-      "monthlyDownloads": 64,
+      "monthlyDownloads": 76,
       "firstPublished": "2026-08-03",
-      "allTimeDownloads": 1672
+      "allTimeDownloads": 1684
     },
     "exposure-score": {
       "monthlyDownloads": 50,
@@ -12,9 +12,9 @@
       "allTimeDownloads": 1386
     },
     "pan-card-validator": {
-      "monthlyDownloads": 65,
+      "monthlyDownloads": 68,
       "firstPublished": "2026-09-16",
-      "allTimeDownloads": 1260
+      "allTimeDownloads": 1263
     },
     "gst-validator": {
       "monthlyDownloads": 45,
@@ -27,34 +27,34 @@
       "allTimeDownloads": 1318
     },
     "photo-hash": {
-      "monthlyDownloads": 81,
+      "monthlyDownloads": 82,
       "firstPublished": "2026-09-16",
-      "allTimeDownloads": 1293
+      "allTimeDownloads": 1294
     },
     "@vjymisal0/upi-link": {
-      "monthlyDownloads": 91,
+      "monthlyDownloads": 99,
       "firstPublished": "2026-09-17",
-      "allTimeDownloads": 1263
+      "allTimeDownloads": 1271
     },
     "glare-score": {
-      "monthlyDownloads": 66,
+      "monthlyDownloads": 67,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1153
+      "allTimeDownloads": 1154
     },
     "pkg-bin-doctor": {
-      "monthlyDownloads": 34,
+      "monthlyDownloads": 35,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 729
+      "allTimeDownloads": 730
     },
     "contrast-score": {
-      "monthlyDownloads": 60,
+      "monthlyDownloads": 67,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1174
+      "allTimeDownloads": 1181
     },
     "@vjymisal0/aadhaar-mask": {
-      "monthlyDownloads": 63,
+      "monthlyDownloads": 69,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 924
+      "allTimeDownloads": 930
     },
     "env-example-drift": {
       "monthlyDownloads": 71,
@@ -62,67 +62,79 @@
       "allTimeDownloads": 699
     },
     "shadow-score": {
-      "monthlyDownloads": 95,
+      "monthlyDownloads": 96,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1168
+      "allTimeDownloads": 1169
     },
     "todo-expiry": {
-      "monthlyDownloads": 33,
+      "monthlyDownloads": 34,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 566
+      "allTimeDownloads": 567
     },
     "upi-validator": {
-      "monthlyDownloads": 132,
+      "monthlyDownloads": 137,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1090
+      "allTimeDownloads": 1095
     },
     "rupee-words": {
-      "monthlyDownloads": 84,
+      "monthlyDownloads": 87,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 854
+      "allTimeDownloads": 857
     },
     "skew-score": {
-      "monthlyDownloads": 50,
+      "monthlyDownloads": 53,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 612
+      "allTimeDownloads": 615
     },
     "ifsc-code-validator": {
-      "monthlyDownloads": 37,
+      "monthlyDownloads": 38,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 434
+      "allTimeDownloads": 435
     },
     "indian-vehicle-number": {
-      "monthlyDownloads": 33,
+      "monthlyDownloads": 35,
       "firstPublished": "2026-10-02",
-      "allTimeDownloads": 437
+      "allTimeDownloads": 439
     },
     "inkwire": {
-      "monthlyDownloads": 34,
+      "monthlyDownloads": 35,
       "firstPublished": "2026-10-01",
-      "allTimeDownloads": 592
+      "allTimeDownloads": 593
     },
     "mcp-tool-schema-lint": {
       "monthlyDownloads": 256,
       "firstPublished": "2026-09-30",
-      "allTimeDownloads": 628
+      "allTimeDownloads": 633
     },
     "env-leak-guard": {
-      "monthlyDownloads": 139,
+      "monthlyDownloads": 145,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 579
+      "allTimeDownloads": 585
     },
     "prompt-token-meter": {
-      "monthlyDownloads": 69,
+      "monthlyDownloads": 75,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 468
+      "allTimeDownloads": 474
     },
     "@vjymisal0/agentrules": {
-      "monthlyDownloads": 43,
+      "monthlyDownloads": 49,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 385
+      "allTimeDownloads": 391
     }
   },
   "contributions": [
+    {
+      "repo": "Automattic/studio",
+      "title": "Load only the active CLI translation catalog",
+      "url": "https://github.com/Automattic/studio/pull/5913",
+      "number": 5913,
+      "date": "2026-12-03",
+      "kind": "cleanup",
+      "techs": [
+        "TypeScript"
+      ],
+      "auto": true
+    },
     {
       "repo": "getsentry/sentry-docs",
       "title": "docs(python): List boto3 span operations in the 3.x migration guide",
