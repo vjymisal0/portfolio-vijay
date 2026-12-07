@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-07T03:01:23.807Z",
+  "updatedAt": "2026-12-07T15:01:26.079Z",
   "packages": {
     "blur-score": {
-      "monthlyDownloads": 85,
+      "monthlyDownloads": 87,
       "firstPublished": "2026-08-03",
-      "allTimeDownloads": 1721
+      "allTimeDownloads": 1723
     },
     "exposure-score": {
       "monthlyDownloads": 58,
@@ -12,9 +12,9 @@
       "allTimeDownloads": 1410
     },
     "pan-card-validator": {
-      "monthlyDownloads": 65,
+      "monthlyDownloads": 66,
       "firstPublished": "2026-09-16",
-      "allTimeDownloads": 1281
+      "allTimeDownloads": 1282
     },
     "gst-validator": {
       "monthlyDownloads": 53,
@@ -47,19 +47,19 @@
       "allTimeDownloads": 741
     },
     "contrast-score": {
-      "monthlyDownloads": 83,
+      "monthlyDownloads": 85,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1211
+      "allTimeDownloads": 1213
     },
     "@vjymisal0/aadhaar-mask": {
-      "monthlyDownloads": 77,
+      "monthlyDownloads": 78,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 944
+      "allTimeDownloads": 945
     },
     "env-example-drift": {
-      "monthlyDownloads": 75,
+      "monthlyDownloads": 76,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 712
+      "allTimeDownloads": 713
     },
     "shadow-score": {
       "monthlyDownloads": 91,
@@ -72,24 +72,24 @@
       "allTimeDownloads": 575
     },
     "upi-validator": {
-      "monthlyDownloads": 144,
+      "monthlyDownloads": 155,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1124
+      "allTimeDownloads": 1135
     },
     "rupee-words": {
-      "monthlyDownloads": 85,
+      "monthlyDownloads": 87,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 873
+      "allTimeDownloads": 875
     },
     "skew-score": {
-      "monthlyDownloads": 53,
+      "monthlyDownloads": 54,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 626
+      "allTimeDownloads": 627
     },
     "ifsc-code-validator": {
-      "monthlyDownloads": 41,
+      "monthlyDownloads": 43,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 443
+      "allTimeDownloads": 445
     },
     "indian-vehicle-number": {
       "monthlyDownloads": 40,
@@ -104,17 +104,17 @@
     "mcp-tool-schema-lint": {
       "monthlyDownloads": 256,
       "firstPublished": "2026-09-30",
-      "allTimeDownloads": 645
+      "allTimeDownloads": 647
     },
     "env-leak-guard": {
-      "monthlyDownloads": 142,
+      "monthlyDownloads": 146,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 599
+      "allTimeDownloads": 603
     },
     "prompt-token-meter": {
-      "monthlyDownloads": 79,
+      "monthlyDownloads": 82,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 486
+      "allTimeDownloads": 489
     },
     "@vjymisal0/agentrules": {
       "monthlyDownloads": 51,
