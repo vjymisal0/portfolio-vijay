@@ -1,125 +1,125 @@
 {
-  "updatedAt": "2026-12-09T03:00:48.582Z",
+  "updatedAt": "2026-12-10T03:01:24.798Z",
   "packages": {
     "blur-score": {
-      "monthlyDownloads": 84,
+      "monthlyDownloads": 85,
       "firstPublished": "2026-08-03",
-      "allTimeDownloads": 1732
+      "allTimeDownloads": 1734
     },
     "exposure-score": {
-      "monthlyDownloads": 57,
+      "monthlyDownloads": 59,
       "firstPublished": "2026-08-03",
-      "allTimeDownloads": 1421
+      "allTimeDownloads": 1424
     },
     "pan-card-validator": {
-      "monthlyDownloads": 65,
+      "monthlyDownloads": 70,
       "firstPublished": "2026-09-16",
-      "allTimeDownloads": 1288
+      "allTimeDownloads": 1293
     },
     "gst-validator": {
-      "monthlyDownloads": 53,
+      "monthlyDownloads": 55,
       "firstPublished": "2026-09-16",
-      "allTimeDownloads": 1169
+      "allTimeDownloads": 1175
     },
     "exif-purge": {
-      "monthlyDownloads": 82,
+      "monthlyDownloads": 83,
       "firstPublished": "2026-09-16",
-      "allTimeDownloads": 1353
+      "allTimeDownloads": 1355
     },
     "photo-hash": {
       "monthlyDownloads": 68,
       "firstPublished": "2026-09-16",
-      "allTimeDownloads": 1331
+      "allTimeDownloads": 1334
     },
     "@vjymisal0/upi-link": {
-      "monthlyDownloads": 106,
+      "monthlyDownloads": 109,
       "firstPublished": "2026-09-17",
-      "allTimeDownloads": 1306
+      "allTimeDownloads": 1316
     },
     "glare-score": {
-      "monthlyDownloads": 71,
+      "monthlyDownloads": 70,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1193
+      "allTimeDownloads": 1195
     },
     "pkg-bin-doctor": {
-      "monthlyDownloads": 36,
+      "monthlyDownloads": 37,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 749
+      "allTimeDownloads": 753
     },
     "contrast-score": {
       "monthlyDownloads": 76,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1224
+      "allTimeDownloads": 1226
     },
     "@vjymisal0/aadhaar-mask": {
-      "monthlyDownloads": 76,
+      "monthlyDownloads": 78,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 952
+      "allTimeDownloads": 962
     },
     "env-example-drift": {
-      "monthlyDownloads": 75,
+      "monthlyDownloads": 78,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 730
+      "allTimeDownloads": 733
     },
     "shadow-score": {
       "monthlyDownloads": 83,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1209
+      "allTimeDownloads": 1211
     },
     "todo-expiry": {
-      "monthlyDownloads": 34,
+      "monthlyDownloads": 36,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 587
+      "allTimeDownloads": 589
     },
     "upi-validator": {
-      "monthlyDownloads": 158,
+      "monthlyDownloads": 162,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1151
+      "allTimeDownloads": 1157
     },
     "rupee-words": {
       "monthlyDownloads": 80,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 889
+      "allTimeDownloads": 894
     },
     "skew-score": {
       "monthlyDownloads": 49,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 640
+      "allTimeDownloads": 643
     },
     "ifsc-code-validator": {
       "monthlyDownloads": 39,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 455
+      "allTimeDownloads": 457
     },
     "indian-vehicle-number": {
       "monthlyDownloads": 40,
       "firstPublished": "2026-10-02",
-      "allTimeDownloads": 460
+      "allTimeDownloads": 461
     },
     "inkwire": {
-      "monthlyDownloads": 40,
+      "monthlyDownloads": 39,
       "firstPublished": "2026-10-01",
-      "allTimeDownloads": 617
+      "allTimeDownloads": 619
     },
     "mcp-tool-schema-lint": {
-      "monthlyDownloads": 115,
+      "monthlyDownloads": 117,
       "firstPublished": "2026-09-30",
-      "allTimeDownloads": 665
+      "allTimeDownloads": 669
     },
     "env-leak-guard": {
-      "monthlyDownloads": 154,
+      "monthlyDownloads": 152,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 634
+      "allTimeDownloads": 640
     },
     "prompt-token-meter": {
-      "monthlyDownloads": 78,
+      "monthlyDownloads": 79,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 503
+      "allTimeDownloads": 505
     },
     "@vjymisal0/agentrules": {
-      "monthlyDownloads": 48,
+      "monthlyDownloads": 49,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 406
+      "allTimeDownloads": 410
     }
   },
   "contributions": [
