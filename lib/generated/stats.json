@@ -1,128 +1,140 @@
 {
-  "updatedAt": "2026-12-10T03:01:24.798Z",
+  "updatedAt": "2026-12-10T15:01:26.628Z",
   "packages": {
     "blur-score": {
-      "monthlyDownloads": 85,
+      "monthlyDownloads": 87,
       "firstPublished": "2026-08-03",
-      "allTimeDownloads": 1734
+      "allTimeDownloads": 1736
     },
     "exposure-score": {
-      "monthlyDownloads": 59,
+      "monthlyDownloads": 60,
       "firstPublished": "2026-08-03",
-      "allTimeDownloads": 1424
+      "allTimeDownloads": 1425
     },
     "pan-card-validator": {
-      "monthlyDownloads": 70,
+      "monthlyDownloads": 73,
       "firstPublished": "2026-09-16",
-      "allTimeDownloads": 1293
+      "allTimeDownloads": 1296
     },
     "gst-validator": {
-      "monthlyDownloads": 55,
+      "monthlyDownloads": 58,
       "firstPublished": "2026-09-16",
-      "allTimeDownloads": 1175
+      "allTimeDownloads": 1178
     },
     "exif-purge": {
-      "monthlyDownloads": 83,
+      "monthlyDownloads": 84,
       "firstPublished": "2026-09-16",
-      "allTimeDownloads": 1355
+      "allTimeDownloads": 1356
     },
     "photo-hash": {
-      "monthlyDownloads": 68,
+      "monthlyDownloads": 69,
       "firstPublished": "2026-09-16",
-      "allTimeDownloads": 1334
+      "allTimeDownloads": 1335
     },
     "@vjymisal0/upi-link": {
-      "monthlyDownloads": 109,
+      "monthlyDownloads": 110,
       "firstPublished": "2026-09-17",
-      "allTimeDownloads": 1316
+      "allTimeDownloads": 1317
     },
     "glare-score": {
-      "monthlyDownloads": 70,
+      "monthlyDownloads": 72,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1195
+      "allTimeDownloads": 1197
     },
     "pkg-bin-doctor": {
-      "monthlyDownloads": 37,
+      "monthlyDownloads": 39,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 753
+      "allTimeDownloads": 755
     },
     "contrast-score": {
-      "monthlyDownloads": 76,
+      "monthlyDownloads": 77,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1226
+      "allTimeDownloads": 1227
     },
     "@vjymisal0/aadhaar-mask": {
-      "monthlyDownloads": 78,
+      "monthlyDownloads": 81,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 962
+      "allTimeDownloads": 965
     },
     "env-example-drift": {
-      "monthlyDownloads": 78,
+      "monthlyDownloads": 79,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 733
+      "allTimeDownloads": 734
     },
     "shadow-score": {
-      "monthlyDownloads": 83,
+      "monthlyDownloads": 85,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1211
+      "allTimeDownloads": 1213
     },
     "todo-expiry": {
-      "monthlyDownloads": 36,
+      "monthlyDownloads": 38,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 589
+      "allTimeDownloads": 591
     },
     "upi-validator": {
-      "monthlyDownloads": 162,
+      "monthlyDownloads": 165,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1157
+      "allTimeDownloads": 1160
     },
     "rupee-words": {
-      "monthlyDownloads": 80,
+      "monthlyDownloads": 81,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 894
+      "allTimeDownloads": 895
     },
     "skew-score": {
-      "monthlyDownloads": 49,
+      "monthlyDownloads": 50,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 643
+      "allTimeDownloads": 644
     },
     "ifsc-code-validator": {
-      "monthlyDownloads": 39,
+      "monthlyDownloads": 42,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 457
+      "allTimeDownloads": 460
     },
     "indian-vehicle-number": {
-      "monthlyDownloads": 40,
+      "monthlyDownloads": 41,
       "firstPublished": "2026-10-02",
-      "allTimeDownloads": 461
+      "allTimeDownloads": 462
     },
     "inkwire": {
-      "monthlyDownloads": 39,
+      "monthlyDownloads": 40,
       "firstPublished": "2026-10-01",
-      "allTimeDownloads": 619
+      "allTimeDownloads": 620
     },
     "mcp-tool-schema-lint": {
       "monthlyDownloads": 117,
       "firstPublished": "2026-09-30",
-      "allTimeDownloads": 669
+      "allTimeDownloads": 673
     },
     "env-leak-guard": {
-      "monthlyDownloads": 152,
+      "monthlyDownloads": 162,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 640
+      "allTimeDownloads": 650
     },
     "prompt-token-meter": {
-      "monthlyDownloads": 79,
+      "monthlyDownloads": 81,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 505
+      "allTimeDownloads": 507
     },
     "@vjymisal0/agentrules": {
-      "monthlyDownloads": 49,
+      "monthlyDownloads": 50,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 410
+      "allTimeDownloads": 411
     }
   },
   "contributions": [
+    {
+      "repo": "lugia19/Claude-Usage-Extension",
+      "title": "fix: mount the usage block in the kf-nav sidebar",
+      "url": "https://github.com/lugia19/Claude-Usage-Extension/pull/210",
+      "number": 210,
+      "date": "2026-12-10",
+      "kind": "fix",
+      "techs": [
+        "JavaScript"
+      ],
+      "auto": true
+    },
     {
       "repo": "Automattic/studio",
       "title": "Load only the active CLI translation catalog",
