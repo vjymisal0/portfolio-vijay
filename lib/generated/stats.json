@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-10T15:01:26.628Z",
+  "updatedAt": "2026-12-11T03:01:24.726Z",
   "packages": {
     "blur-score": {
-      "monthlyDownloads": 87,
+      "monthlyDownloads": 86,
       "firstPublished": "2026-08-03",
       "allTimeDownloads": 1736
     },
     "exposure-score": {
-      "monthlyDownloads": 60,
+      "monthlyDownloads": 58,
       "firstPublished": "2026-08-03",
       "allTimeDownloads": 1425
     },
     "pan-card-validator": {
-      "monthlyDownloads": 73,
+      "monthlyDownloads": 72,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 1296
     },
     "gst-validator": {
-      "monthlyDownloads": 58,
+      "monthlyDownloads": 57,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 1178
     },
@@ -27,12 +27,12 @@
       "allTimeDownloads": 1356
     },
     "photo-hash": {
-      "monthlyDownloads": 69,
+      "monthlyDownloads": 68,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 1335
     },
     "@vjymisal0/upi-link": {
-      "monthlyDownloads": 110,
+      "monthlyDownloads": 109,
       "firstPublished": "2026-09-17",
       "allTimeDownloads": 1317
     },
@@ -42,7 +42,7 @@
       "allTimeDownloads": 1197
     },
     "pkg-bin-doctor": {
-      "monthlyDownloads": 39,
+      "monthlyDownloads": 37,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 755
     },
@@ -57,12 +57,12 @@
       "allTimeDownloads": 965
     },
     "env-example-drift": {
-      "monthlyDownloads": 79,
+      "monthlyDownloads": 76,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 734
     },
     "shadow-score": {
-      "monthlyDownloads": 85,
+      "monthlyDownloads": 81,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1213
     },
@@ -72,17 +72,17 @@
       "allTimeDownloads": 591
     },
     "upi-validator": {
-      "monthlyDownloads": 165,
+      "monthlyDownloads": 164,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1160
     },
     "rupee-words": {
-      "monthlyDownloads": 81,
+      "monthlyDownloads": 73,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 895
     },
     "skew-score": {
-      "monthlyDownloads": 50,
+      "monthlyDownloads": 48,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 644
     },
@@ -92,12 +92,12 @@
       "allTimeDownloads": 460
     },
     "indian-vehicle-number": {
-      "monthlyDownloads": 41,
+      "monthlyDownloads": 40,
       "firstPublished": "2026-10-02",
       "allTimeDownloads": 462
     },
     "inkwire": {
-      "monthlyDownloads": 40,
+      "monthlyDownloads": 39,
       "firstPublished": "2026-10-01",
       "allTimeDownloads": 620
     },
@@ -107,22 +107,34 @@
       "allTimeDownloads": 673
     },
     "env-leak-guard": {
-      "monthlyDownloads": 162,
+      "monthlyDownloads": 159,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 650
     },
     "prompt-token-meter": {
-      "monthlyDownloads": 81,
+      "monthlyDownloads": 78,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 507
     },
     "@vjymisal0/agentrules": {
-      "monthlyDownloads": 50,
+      "monthlyDownloads": 49,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 411
     }
   },
   "contributions": [
+    {
+      "repo": "reflex-dev/reflex",
+      "title": "fix(run): report a short REFLEX_SECRET_KEY as a one-line error",
+      "url": "https://github.com/reflex-dev/reflex/pull/8221",
+      "number": 8221,
+      "date": "2026-12-10",
+      "kind": "fix",
+      "techs": [
+        "Python"
+      ],
+      "auto": true
+    },
     {
       "repo": "lugia19/Claude-Usage-Extension",
       "title": "fix: mount the usage block in the kf-nav sidebar",
