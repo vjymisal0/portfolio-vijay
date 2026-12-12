@@ -1,55 +1,48 @@
 'use client'
 
-import { motion } from 'framer-motion'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { FaGithub } from 'react-icons/fa'
+import { Search } from 'lucide-react'
 import { sectionForPath, sections } from '@/lib/sections'
+import { OPEN_COMMAND_BAR } from './command-bar'
 
 export default function StickyNavbar() {
   const activeId = sectionForPath(usePathname()).id
-
   return (
-    <header className="fixed top-3 sm:top-6 inset-x-0 z-50 flex justify-center px-3 sm:px-4 pointer-events-none">
-      <nav aria-label="Main navigation" className="nav-scroll flex items-center gap-0.5 sm:gap-1 px-2 py-2 max-w-full overflow-x-auto bg-card/90 backdrop-blur-xl border border-border rounded-2xl shadow-[0_12px_30px_rgba(15,23,42,0.08)] pointer-events-auto">
-        <Link href="/" className="hidden sm:flex items-center gap-2 px-3 mr-1 text-xs font-bold tracking-tight text-foreground" aria-label="Vijay Misal home">
-          <span className="text-primary">&gt;_</span> VM
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-border bg-background/95 backdrop-blur-md">
+      <div className="mx-auto flex h-16 max-w-[1200px] items-center justify-between px-3 sm:h-20 sm:px-8">
+        <Link
+          href="/"
+          className="flex items-center font-body text-2xl font-black tracking-[-0.09em] sm:text-3xl"
+          aria-label="Vijay Misal home"
+        >
+          VM<span className="text-[#f0531c]">.</span>
         </Link>
-        {sections.map((item) => {
-          const isActive = activeId === item.id
-
-          return (
+        <nav
+          aria-label="Main navigation"
+          className="flex items-center gap-3 font-body text-xs font-medium sm:gap-7 sm:text-sm lg:gap-10"
+        >
+          {sections.map((item) => (
             <Link
               key={item.id}
               href={item.href}
-              aria-current={isActive ? 'page' : undefined}
-              className={`relative shrink-0 px-3 sm:px-4 py-2.5 sm:py-1.5 text-[12px] sm:text-[13px] font-medium transition-colors hover:text-primary z-10 ${isActive ? 'text-primary' : 'text-muted-foreground'}`}
+              aria-current={activeId === item.id ? 'page' : undefined}
+              className="relative py-3 text-muted-foreground hover:text-primary aria-[current]:text-foreground aria-[current]:after:absolute aria-[current]:after:inset-x-0 aria-[current]:after:bottom-1 aria-[current]:after:h-0.5 aria-[current]:after:bg-[#fa5015]"
             >
-              <span className="relative z-10 sm:hidden">{item.short}</span>
-              <span className="relative z-10 hidden sm:inline">{item.label}</span>
-              {isActive && (
-                <motion.span
-                  layoutId="active-nav-pill"
-                  className="absolute inset-0 rounded-xl bg-primary/15"
-                  transition={{ type: 'spring', bounce: 0.15, duration: 0.5 }}
-                />
-              )}
+              <span className="sm:hidden">{item.short}</span>
+              <span className="hidden sm:inline">{item.label}</span>
             </Link>
-          )
-        })}
-
-        <div className="ml-1 sm:ml-4 pl-2 sm:pl-4 border-l border-border flex items-center gap-1 shrink-0">
-          <a
-            href="https://github.com/vjymisal0"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-muted-foreground hover:text-primary transition-colors p-2.5 sm:p-1.5"
-            aria-label="GitHub"
-          >
-            <FaGithub className="h-4 w-4" />
-          </a>
-        </div>
-      </nav>
+          ))}
+        </nav>
+        <button
+          aria-label="Open command bar"
+          onClick={() => window.dispatchEvent(new Event(OPEN_COMMAND_BAR))}
+          className="flex items-center gap-3 rounded-lg border-border p-2 text-xs hover:text-primary sm:border sm:px-3"
+        >
+          <Search size={16} />
+          <kbd className="hidden sm:inline">Ctrl K</kbd>
+        </button>
+      </div>
     </header>
   )
 }

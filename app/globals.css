@@ -39,22 +39,22 @@ body {
 @layer base {
   :root {
     --background: 42 33% 97%;
-    --foreground: 222 35% 12%;
+    --foreground: 150 5% 12%;
     --card: 0 0% 100%;
-    --card-foreground: 222 35% 12%;
+    --card-foreground: 150 5% 12%;
     --popover: 0 0% 100%;
-    --popover-foreground: 222 35% 12%;
-    --primary: 221 70% 35%;
+    --popover-foreground: 150 5% 12%;
+    --primary: 16 89% 39%;
     --primary-foreground: 0 0% 100%;
     --secondary: 42 25% 91%;
-    --secondary-foreground: 222 35% 12%;
+    --secondary-foreground: 150 5% 12%;
     --muted: 42 25% 91%;
-    --muted-foreground: 222 12% 42%;
+    --muted-foreground: 45 3% 36%;
     --accent: 17 85% 54%;
     --accent-foreground: 0 0% 100%;
-    --border: 222 16% 82%;
-    --input: 222 16% 82%;
-    --ring: 221 70% 35%;
+    --border: 40 9% 81%;
+    --input: 40 9% 81%;
+    --ring: 16 89% 39%;
     --radius: 0.75rem;
   }
 }
