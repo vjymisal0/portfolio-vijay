@@ -8,10 +8,20 @@ const { chromium } = require('playwright')
     const errors = []
     page.on('pageerror', error => errors.push(error.message))
     const base = process.env.PORTFOLIO_URL || 'http://localhost:3000'
+    async function checkGrid() {
+      const grid = await page.locator('main').evaluate(el => {
+        const css = getComputedStyle(el.parentElement)
+        return [css.backgroundImage, css.backgroundSize]
+      })
+      assert.match(grid[0], /radial-gradient/)
+      assert.equal(grid[1], '18px 18px')
+    }
     for (const width of [375, 768, 1440]) {
       await page.setViewportSize({ width, height: 900 })
       await page.goto(base)
       await page.getByRole('heading', { level: 1 }).waitFor()
+      await checkGrid()
+      assert.equal(await page.getByRole('button', { name: 'Next shape' }).count(), 0)
       assert.match(await page.locator('h1').innerText(), /Software engineer,\s+building with AI\./)
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false)
       assert.equal(await page.getByRole('region', { name: 'home content' }).evaluate(el => el.scrollWidth > el.clientWidth), false)
@@ -26,6 +36,7 @@ const { chromium } = require('playwright')
       await page.goto(`${base}/${section}`)
       const heading = page.getByRole('heading', { name: title, exact: true })
       await heading.waitFor()
+      await checkGrid()
       const style = await heading.evaluate(el => {
         const css = getComputedStyle(el)
         return { family: css.fontFamily, size: css.fontSize, weight: css.fontWeight }
