@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-11T15:01:20.125Z",
+  "updatedAt": "2026-12-12T03:01:21.974Z",
   "packages": {
     "blur-score": {
-      "monthlyDownloads": 91,
+      "monthlyDownloads": 90,
       "firstPublished": "2026-08-03",
       "allTimeDownloads": 1741
     },
     "exposure-score": {
-      "monthlyDownloads": 60,
+      "monthlyDownloads": 57,
       "firstPublished": "2026-08-03",
       "allTimeDownloads": 1427
     },
     "pan-card-validator": {
-      "monthlyDownloads": 85,
+      "monthlyDownloads": 82,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 1309
     },
@@ -22,22 +22,22 @@
       "allTimeDownloads": 1186
     },
     "exif-purge": {
-      "monthlyDownloads": 87,
+      "monthlyDownloads": 83,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 1359
     },
     "photo-hash": {
-      "monthlyDownloads": 74,
+      "monthlyDownloads": 73,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 1341
     },
     "@vjymisal0/upi-link": {
-      "monthlyDownloads": 115,
+      "monthlyDownloads": 114,
       "firstPublished": "2026-09-17",
       "allTimeDownloads": 1323
     },
     "glare-score": {
-      "monthlyDownloads": 80,
+      "monthlyDownloads": 78,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1205
     },
@@ -47,12 +47,12 @@
       "allTimeDownloads": 765
     },
     "contrast-score": {
-      "monthlyDownloads": 85,
+      "monthlyDownloads": 83,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1235
     },
     "@vjymisal0/aadhaar-mask": {
-      "monthlyDownloads": 92,
+      "monthlyDownloads": 89,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 976
     },
@@ -62,42 +62,42 @@
       "allTimeDownloads": 741
     },
     "shadow-score": {
-      "monthlyDownloads": 96,
+      "monthlyDownloads": 95,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1228
     },
     "todo-expiry": {
-      "monthlyDownloads": 46,
+      "monthlyDownloads": 45,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 599
     },
     "upi-validator": {
-      "monthlyDownloads": 177,
+      "monthlyDownloads": 161,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1173
     },
     "rupee-words": {
-      "monthlyDownloads": 82,
+      "monthlyDownloads": 80,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 904
     },
     "skew-score": {
-      "monthlyDownloads": 55,
+      "monthlyDownloads": 53,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 651
     },
     "ifsc-code-validator": {
-      "monthlyDownloads": 44,
+      "monthlyDownloads": 43,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 462
     },
     "indian-vehicle-number": {
-      "monthlyDownloads": 44,
+      "monthlyDownloads": 43,
       "firstPublished": "2026-10-02",
       "allTimeDownloads": 466
     },
     "inkwire": {
-      "monthlyDownloads": 44,
+      "monthlyDownloads": 41,
       "firstPublished": "2026-10-01",
       "allTimeDownloads": 625
     },
@@ -107,22 +107,34 @@
       "allTimeDownloads": 679
     },
     "env-leak-guard": {
-      "monthlyDownloads": 165,
+      "monthlyDownloads": 159,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 656
     },
     "prompt-token-meter": {
-      "monthlyDownloads": 85,
+      "monthlyDownloads": 79,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 514
     },
     "@vjymisal0/agentrules": {
-      "monthlyDownloads": 55,
+      "monthlyDownloads": 48,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 417
     }
   },
   "contributions": [
+    {
+      "repo": "elastic/elasticsearch",
+      "title": "Fix _field_caps with types query parameter returning objects/nested types",
+      "url": "https://github.com/elastic/elasticsearch/pull/157063",
+      "number": 157063,
+      "date": "2026-12-11",
+      "kind": "fix",
+      "techs": [
+        "Java"
+      ],
+      "auto": true
+    },
     {
       "repo": "reflex-dev/reflex",
       "title": "fix(run): report a short REFLEX_SECRET_KEY as a one-line error",
