@@ -1,103 +1,103 @@
 {
-  "updatedAt": "2026-12-13T15:01:20.294Z",
+  "updatedAt": "2026-12-14T03:01:21.227Z",
   "packages": {
     "blur-score": {
-      "monthlyDownloads": 585,
+      "monthlyDownloads": 582,
       "firstPublished": "2026-08-03",
       "allTimeDownloads": 2237
     },
     "exposure-score": {
-      "monthlyDownloads": 673,
+      "monthlyDownloads": 671,
       "firstPublished": "2026-08-03",
       "allTimeDownloads": 2043
     },
     "pan-card-validator": {
-      "monthlyDownloads": 671,
+      "monthlyDownloads": 669,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 1899
     },
     "gst-validator": {
-      "monthlyDownloads": 611,
+      "monthlyDownloads": 609,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 1733
     },
     "exif-purge": {
-      "monthlyDownloads": 608,
+      "monthlyDownloads": 593,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 1884
     },
     "photo-hash": {
-      "monthlyDownloads": 649,
+      "monthlyDownloads": 647,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 1917
     },
     "@vjymisal0/upi-link": {
-      "monthlyDownloads": 631,
+      "monthlyDownloads": 625,
       "firstPublished": "2026-09-17",
       "allTimeDownloads": 1842
     },
     "glare-score": {
-      "monthlyDownloads": 677,
+      "monthlyDownloads": 674,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1806
     },
     "pkg-bin-doctor": {
-      "monthlyDownloads": 594,
+      "monthlyDownloads": 592,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1312
     },
     "contrast-score": {
-      "monthlyDownloads": 622,
+      "monthlyDownloads": 620,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1775
     },
     "@vjymisal0/aadhaar-mask": {
-      "monthlyDownloads": 608,
+      "monthlyDownloads": 606,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1495
     },
     "env-example-drift": {
-      "monthlyDownloads": 599,
+      "monthlyDownloads": 595,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1258
     },
     "shadow-score": {
-      "monthlyDownloads": 702,
+      "monthlyDownloads": 697,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1836
     },
     "todo-expiry": {
-      "monthlyDownloads": 529,
+      "monthlyDownloads": 527,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1083
     },
     "upi-validator": {
-      "monthlyDownloads": 697,
+      "monthlyDownloads": 693,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1718
     },
     "rupee-words": {
-      "monthlyDownloads": 579,
+      "monthlyDownloads": 575,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1404
     },
     "skew-score": {
-      "monthlyDownloads": 675,
+      "monthlyDownloads": 673,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 1274
     },
     "ifsc-code-validator": {
-      "monthlyDownloads": 569,
+      "monthlyDownloads": 567,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 988
     },
     "indian-vehicle-number": {
-      "monthlyDownloads": 406,
+      "monthlyDownloads": 403,
       "firstPublished": "2026-10-02",
       "allTimeDownloads": 832
     },
     "inkwire": {
-      "monthlyDownloads": 587,
+      "monthlyDownloads": 584,
       "firstPublished": "2026-10-01",
       "allTimeDownloads": 1171
     },
@@ -107,22 +107,34 @@
       "allTimeDownloads": 1103
     },
     "env-leak-guard": {
-      "monthlyDownloads": 711,
+      "monthlyDownloads": 708,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 1218
     },
     "prompt-token-meter": {
-      "monthlyDownloads": 581,
+      "monthlyDownloads": 576,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 1020
     },
     "@vjymisal0/agentrules": {
-      "monthlyDownloads": 430,
+      "monthlyDownloads": 425,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 799
     }
   },
   "contributions": [
+    {
+      "repo": "Automattic/cortext",
+      "title": "Fix: Retry list requests after the REST nonce expires",
+      "url": "https://github.com/Automattic/cortext/pull/791",
+      "number": 791,
+      "date": "2026-12-14",
+      "kind": "fix",
+      "techs": [
+        "JavaScript"
+      ],
+      "auto": true
+    },
     {
       "repo": "elastic/elasticsearch",
       "title": "Fix _field_caps with types query parameter returning objects/nested types",
