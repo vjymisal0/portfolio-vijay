@@ -1,125 +1,125 @@
 {
-  "updatedAt": "2026-12-14T03:01:21.227Z",
+  "updatedAt": "2026-12-15T03:01:25.350Z",
   "packages": {
     "blur-score": {
-      "monthlyDownloads": 582,
+      "monthlyDownloads": 597,
       "firstPublished": "2026-08-03",
-      "allTimeDownloads": 2237
+      "allTimeDownloads": 2252
     },
     "exposure-score": {
-      "monthlyDownloads": 671,
+      "monthlyDownloads": 681,
       "firstPublished": "2026-08-03",
-      "allTimeDownloads": 2043
+      "allTimeDownloads": 2054
     },
     "pan-card-validator": {
-      "monthlyDownloads": 669,
+      "monthlyDownloads": 673,
       "firstPublished": "2026-09-16",
-      "allTimeDownloads": 1899
+      "allTimeDownloads": 1910
     },
     "gst-validator": {
-      "monthlyDownloads": 609,
+      "monthlyDownloads": 612,
       "firstPublished": "2026-09-16",
-      "allTimeDownloads": 1733
+      "allTimeDownloads": 1742
     },
     "exif-purge": {
-      "monthlyDownloads": 593,
+      "monthlyDownloads": 604,
       "firstPublished": "2026-09-16",
-      "allTimeDownloads": 1884
+      "allTimeDownloads": 1895
     },
     "photo-hash": {
-      "monthlyDownloads": 647,
+      "monthlyDownloads": 656,
       "firstPublished": "2026-09-16",
-      "allTimeDownloads": 1917
+      "allTimeDownloads": 1927
     },
     "@vjymisal0/upi-link": {
-      "monthlyDownloads": 625,
+      "monthlyDownloads": 620,
       "firstPublished": "2026-09-17",
-      "allTimeDownloads": 1842
+      "allTimeDownloads": 1851
     },
     "glare-score": {
-      "monthlyDownloads": 674,
+      "monthlyDownloads": 688,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1806
+      "allTimeDownloads": 1821
     },
     "pkg-bin-doctor": {
-      "monthlyDownloads": 592,
+      "monthlyDownloads": 598,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1312
+      "allTimeDownloads": 1322
     },
     "contrast-score": {
-      "monthlyDownloads": 620,
+      "monthlyDownloads": 630,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1775
+      "allTimeDownloads": 1788
     },
     "@vjymisal0/aadhaar-mask": {
-      "monthlyDownloads": 606,
+      "monthlyDownloads": 620,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1495
+      "allTimeDownloads": 1510
     },
     "env-example-drift": {
-      "monthlyDownloads": 595,
+      "monthlyDownloads": 599,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1258
+      "allTimeDownloads": 1269
     },
     "shadow-score": {
-      "monthlyDownloads": 697,
+      "monthlyDownloads": 709,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1836
+      "allTimeDownloads": 1850
     },
     "todo-expiry": {
-      "monthlyDownloads": 527,
+      "monthlyDownloads": 534,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1083
+      "allTimeDownloads": 1093
     },
     "upi-validator": {
-      "monthlyDownloads": 693,
+      "monthlyDownloads": 705,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1718
+      "allTimeDownloads": 1731
     },
     "rupee-words": {
-      "monthlyDownloads": 575,
+      "monthlyDownloads": 587,
       "firstPublished": "2026-09-15",
-      "allTimeDownloads": 1404
+      "allTimeDownloads": 1416
     },
     "skew-score": {
-      "monthlyDownloads": 673,
+      "monthlyDownloads": 687,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 1274
+      "allTimeDownloads": 1288
     },
     "ifsc-code-validator": {
-      "monthlyDownloads": 567,
+      "monthlyDownloads": 580,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 988
+      "allTimeDownloads": 1001
     },
     "indian-vehicle-number": {
-      "monthlyDownloads": 403,
+      "monthlyDownloads": 411,
       "firstPublished": "2026-10-02",
-      "allTimeDownloads": 832
+      "allTimeDownloads": 840
     },
     "inkwire": {
-      "monthlyDownloads": 584,
+      "monthlyDownloads": 597,
       "firstPublished": "2026-10-01",
-      "allTimeDownloads": 1171
+      "allTimeDownloads": 1184
     },
     "mcp-tool-schema-lint": {
       "monthlyDownloads": 117,
       "firstPublished": "2026-09-30",
-      "allTimeDownloads": 1103
+      "allTimeDownloads": 1118
     },
     "env-leak-guard": {
-      "monthlyDownloads": 708,
+      "monthlyDownloads": 707,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 1218
+      "allTimeDownloads": 1230
     },
     "prompt-token-meter": {
-      "monthlyDownloads": 576,
+      "monthlyDownloads": 585,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 1020
+      "allTimeDownloads": 1029
     },
     "@vjymisal0/agentrules": {
-      "monthlyDownloads": 425,
+      "monthlyDownloads": 432,
       "firstPublished": "2026-09-25",
-      "allTimeDownloads": 799
+      "allTimeDownloads": 806
     }
   },
   "contributions": [
@@ -564,6 +564,30 @@
       "kind": "fix",
       "techs": [
         "C#"
+      ],
+      "auto": true
+    },
+    {
+      "repo": "jberkel/SQLite.swift",
+      "title": "Fix recurring crash when Connection deinitializes",
+      "url": "https://github.com/jberkel/SQLite.swift/pull/1373",
+      "number": 1373,
+      "date": "2026-09-13",
+      "kind": "fix",
+      "techs": [
+        "Swift"
+      ],
+      "auto": true
+    },
+    {
+      "repo": "jberkel/SQLite.swift",
+      "title": "Fix invalid SQL for column-level CHECK constraints using range/BETWEEN expressions",
+      "url": "https://github.com/jberkel/SQLite.swift/pull/1371",
+      "number": 1371,
+      "date": "2026-09-13",
+      "kind": "fix",
+      "techs": [
+        "Swift"
       ],
       "auto": true
     },
