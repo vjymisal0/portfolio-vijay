@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T15:01:24.520Z",
+  "updatedAt": "2026-12-15T03:01:25.350Z",
   "packages": {
     "blur-score": {
       "monthlyDownloads": 597,
@@ -7,17 +7,17 @@
       "allTimeDownloads": 2252
     },
     "exposure-score": {
-      "monthlyDownloads": 682,
+      "monthlyDownloads": 681,
       "firstPublished": "2026-08-03",
       "allTimeDownloads": 2054
     },
     "pan-card-validator": {
-      "monthlyDownloads": 680,
+      "monthlyDownloads": 673,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 1910
     },
     "gst-validator": {
-      "monthlyDownloads": 618,
+      "monthlyDownloads": 612,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 1742
     },
@@ -27,52 +27,52 @@
       "allTimeDownloads": 1895
     },
     "photo-hash": {
-      "monthlyDownloads": 657,
+      "monthlyDownloads": 656,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 1927
     },
     "@vjymisal0/upi-link": {
-      "monthlyDownloads": 634,
+      "monthlyDownloads": 620,
       "firstPublished": "2026-09-17",
       "allTimeDownloads": 1851
     },
     "glare-score": {
-      "monthlyDownloads": 689,
+      "monthlyDownloads": 688,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1821
     },
     "pkg-bin-doctor": {
-      "monthlyDownloads": 602,
+      "monthlyDownloads": 598,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1322
     },
     "contrast-score": {
-      "monthlyDownloads": 633,
+      "monthlyDownloads": 630,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1788
     },
     "@vjymisal0/aadhaar-mask": {
-      "monthlyDownloads": 621,
+      "monthlyDownloads": 620,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1510
     },
     "env-example-drift": {
-      "monthlyDownloads": 606,
+      "monthlyDownloads": 599,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1269
     },
     "shadow-score": {
-      "monthlyDownloads": 711,
+      "monthlyDownloads": 709,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1850
     },
     "todo-expiry": {
-      "monthlyDownloads": 537,
+      "monthlyDownloads": 534,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1093
     },
     "upi-validator": {
-      "monthlyDownloads": 706,
+      "monthlyDownloads": 705,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1731
     },
@@ -107,7 +107,7 @@
       "allTimeDownloads": 1118
     },
     "env-leak-guard": {
-      "monthlyDownloads": 720,
+      "monthlyDownloads": 707,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 1230
     },
@@ -564,6 +564,30 @@
       "kind": "fix",
       "techs": [
         "C#"
+      ],
+      "auto": true
+    },
+    {
+      "repo": "jberkel/SQLite.swift",
+      "title": "Fix recurring crash when Connection deinitializes",
+      "url": "https://github.com/jberkel/SQLite.swift/pull/1373",
+      "number": 1373,
+      "date": "2026-09-13",
+      "kind": "fix",
+      "techs": [
+        "Swift"
+      ],
+      "auto": true
+    },
+    {
+      "repo": "jberkel/SQLite.swift",
+      "title": "Fix invalid SQL for column-level CHECK constraints using range/BETWEEN expressions",
+      "url": "https://github.com/jberkel/SQLite.swift/pull/1371",
+      "number": 1371,
+      "date": "2026-09-13",
+      "kind": "fix",
+      "techs": [
+        "Swift"
       ],
       "auto": true
     },
