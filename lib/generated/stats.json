@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T15:01:24.586Z",
+  "updatedAt": "2026-12-16T03:01:18.397Z",
   "packages": {
     "blur-score": {
       "monthlyDownloads": 678,
@@ -12,12 +12,12 @@
       "allTimeDownloads": 2112
     },
     "pan-card-validator": {
-      "monthlyDownloads": 726,
+      "monthlyDownloads": 724,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 1963
     },
     "gst-validator": {
-      "monthlyDownloads": 674,
+      "monthlyDownloads": 673,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 1804
     },
@@ -32,12 +32,12 @@
       "allTimeDownloads": 1994
     },
     "@vjymisal0/upi-link": {
-      "monthlyDownloads": 676,
+      "monthlyDownloads": 675,
       "firstPublished": "2026-09-17",
       "allTimeDownloads": 1907
     },
     "glare-score": {
-      "monthlyDownloads": 742,
+      "monthlyDownloads": 739,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1875
     },
@@ -52,17 +52,17 @@
       "allTimeDownloads": 1845
     },
     "@vjymisal0/aadhaar-mask": {
-      "monthlyDownloads": 677,
+      "monthlyDownloads": 676,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1567
     },
     "env-example-drift": {
-      "monthlyDownloads": 646,
+      "monthlyDownloads": 643,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1316
     },
     "shadow-score": {
-      "monthlyDownloads": 781,
+      "monthlyDownloads": 775,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1922
     },
@@ -72,17 +72,17 @@
       "allTimeDownloads": 1133
     },
     "upi-validator": {
-      "monthlyDownloads": 756,
+      "monthlyDownloads": 747,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1782
     },
     "rupee-words": {
-      "monthlyDownloads": 634,
+      "monthlyDownloads": 633,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1463
     },
     "skew-score": {
-      "monthlyDownloads": 726,
+      "monthlyDownloads": 725,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 1327
     },
@@ -92,7 +92,7 @@
       "allTimeDownloads": 1037
     },
     "indian-vehicle-number": {
-      "monthlyDownloads": 439,
+      "monthlyDownloads": 438,
       "firstPublished": "2026-10-02",
       "allTimeDownloads": 868
     },
@@ -107,12 +107,12 @@
       "allTimeDownloads": 1131
     },
     "env-leak-guard": {
-      "monthlyDownloads": 749,
+      "monthlyDownloads": 747,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 1272
     },
     "prompt-token-meter": {
-      "monthlyDownloads": 621,
+      "monthlyDownloads": 620,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 1065
     },
