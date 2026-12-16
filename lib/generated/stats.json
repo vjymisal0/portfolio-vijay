@@ -1,5 +1,6 @@
 {
   "updatedAt": "2026-12-16T15:01:24.333Z",
+  "npmThrough": "2026-12-15",
   "packages": {
     "blur-score": {
       "monthlyDownloads": 682,
@@ -102,7 +103,7 @@
       "allTimeDownloads": 1236
     },
     "mcp-tool-schema-lint": {
-      "monthlyDownloads": 117,
+      "monthlyDownloads": 544,
       "firstPublished": "2026-09-30",
       "allTimeDownloads": 1156
     },
@@ -129,6 +130,8 @@
       "url": "https://github.com/Automattic/cortext/pull/791",
       "number": 791,
       "date": "2026-12-14",
+      "additions": 94,
+      "deletions": 0,
       "kind": "fix",
       "techs": [
         "JavaScript"
@@ -141,6 +144,8 @@
       "url": "https://github.com/elastic/elasticsearch/pull/157063",
       "number": 157063,
       "date": "2026-12-11",
+      "additions": 79,
+      "deletions": 0,
       "kind": "fix",
       "techs": [
         "Java"
@@ -153,6 +158,8 @@
       "url": "https://github.com/reflex-dev/reflex/pull/8221",
       "number": 8221,
       "date": "2026-12-10",
+      "additions": 50,
+      "deletions": 1,
       "kind": "fix",
       "techs": [
         "Python"
@@ -165,6 +172,8 @@
       "url": "https://github.com/lugia19/Claude-Usage-Extension/pull/210",
       "number": 210,
       "date": "2026-12-10",
+      "additions": 9,
+      "deletions": 0,
       "kind": "fix",
       "techs": [
         "JavaScript"
@@ -177,6 +186,8 @@
       "url": "https://github.com/Automattic/studio/pull/5913",
       "number": 5913,
       "date": "2026-12-03",
+      "additions": 49,
+      "deletions": 19,
       "kind": "cleanup",
       "techs": [
         "TypeScript"
@@ -189,6 +200,8 @@
       "url": "https://github.com/getsentry/sentry-docs/pull/20934",
       "number": 20934,
       "date": "2026-11-30",
+      "additions": 8,
+      "deletions": 0,
       "kind": "docs",
       "techs": [
         "MDX"
@@ -201,6 +214,8 @@
       "url": "https://github.com/reflex-dev/reflex/pull/8022",
       "number": 8022,
       "date": "2026-11-30",
+      "additions": 185,
+      "deletions": 12,
       "kind": "fix",
       "techs": [
         "Python"
@@ -213,6 +228,8 @@
       "url": "https://github.com/securo-finance/securo/pull/2028",
       "number": 2028,
       "date": "2026-11-30",
+      "additions": 375,
+      "deletions": 82,
       "kind": "fix",
       "techs": [
         "Python"
@@ -225,6 +242,8 @@
       "url": "https://github.com/securo-finance/securo/pull/2011",
       "number": 2011,
       "date": "2026-11-28",
+      "additions": 116,
+      "deletions": 3,
       "kind": "fix",
       "techs": [
         "Python"
@@ -237,6 +256,8 @@
       "url": "https://github.com/reflex-dev/reflex/pull/7890",
       "number": 7890,
       "date": "2026-11-23",
+      "additions": 295,
+      "deletions": 9,
       "kind": "fix",
       "techs": [
         "Python"
@@ -249,6 +270,8 @@
       "url": "https://github.com/Vuepic/vue-datepicker/pull/1289",
       "number": 1289,
       "date": "2026-11-23",
+      "additions": 16,
+      "deletions": 1,
       "kind": "fix",
       "techs": [
         "TypeScript"
@@ -261,6 +284,8 @@
       "url": "https://github.com/keploy/keploy/pull/4564",
       "number": 4564,
       "date": "2026-11-22",
+      "additions": 236,
+      "deletions": 0,
       "kind": "tests",
       "techs": [
         "Go"
@@ -273,6 +298,8 @@
       "url": "https://github.com/keploy/keploy/pull/4557",
       "number": 4557,
       "date": "2026-11-22",
+      "additions": 256,
+      "deletions": 68,
       "kind": "fix",
       "techs": [
         "Go"
@@ -285,6 +312,8 @@
       "url": "https://github.com/ipfs/aegir/pull/1989",
       "number": 1989,
       "date": "2026-11-20",
+      "additions": 61,
+      "deletions": 6,
       "kind": "feature",
       "techs": [
         "JavaScript"
@@ -297,6 +326,8 @@
       "url": "https://github.com/reflex-dev/reflex/pull/7936",
       "number": 7936,
       "date": "2026-11-19",
+      "additions": 28,
+      "deletions": 10,
       "kind": "fix",
       "techs": [
         "Python"
@@ -309,6 +340,8 @@
       "url": "https://github.com/payloadcms/payload/pull/18770",
       "number": 18770,
       "date": "2026-11-18",
+      "additions": 3,
+      "deletions": 1,
       "kind": "cleanup",
       "techs": [
         "TypeScript"
@@ -321,6 +354,8 @@
       "url": "https://github.com/strapi/strapi/pull/28158",
       "number": 28158,
       "date": "2026-11-17",
+      "additions": 156,
+      "deletions": 9,
       "kind": "fix",
       "techs": [
         "TypeScript"
@@ -333,6 +368,8 @@
       "url": "https://github.com/supabase/mcp/pull/396",
       "number": 396,
       "date": "2026-11-13",
+      "additions": 3,
+      "deletions": 1,
       "kind": "docs",
       "techs": [
         "TypeScript"
@@ -345,6 +382,8 @@
       "url": "https://github.com/Automattic/studio/pull/5911",
       "number": 5911,
       "date": "2026-11-12",
+      "additions": 3,
+      "deletions": 3,
       "kind": "fix",
       "techs": [
         "TypeScript"
@@ -357,6 +396,8 @@
       "url": "https://github.com/securo-finance/securo/pull/787",
       "number": 787,
       "date": "2026-11-12",
+      "additions": 2347,
+      "deletions": 6,
       "kind": "feature",
       "techs": [
         "Python"
@@ -369,6 +410,8 @@
       "url": "https://github.com/kubestellar/console/pull/24640",
       "number": 24640,
       "date": "2026-11-09",
+      "additions": 111,
+      "deletions": 0,
       "kind": "feature",
       "techs": [
         "TypeScript"
@@ -381,6 +424,8 @@
       "url": "https://github.com/grafana/grafana/pull/130607",
       "number": 130607,
       "date": "2026-11-02",
+      "additions": 524,
+      "deletions": 106,
       "kind": "cleanup",
       "techs": [
         "TypeScript"
@@ -393,6 +438,8 @@
       "url": "https://github.com/reflex-dev/reflex/pull/7715",
       "number": 7715,
       "date": "2026-11-02",
+      "additions": 29,
+      "deletions": 27,
       "kind": "fix",
       "techs": [
         "Python"
@@ -405,6 +452,8 @@
       "url": "https://github.com/securo-finance/securo/pull/1196",
       "number": 1196,
       "date": "2026-11-02",
+      "additions": 136,
+      "deletions": 8,
       "kind": "fix",
       "techs": [
         "Python"
@@ -417,6 +466,8 @@
       "url": "https://github.com/securo-finance/securo/pull/860",
       "number": 860,
       "date": "2026-10-29",
+      "additions": 594,
+      "deletions": 0,
       "kind": "feature",
       "techs": [
         "Python"
@@ -429,6 +480,8 @@
       "url": "https://github.com/lit/lit/pull/5375",
       "number": 5375,
       "date": "2026-10-22",
+      "additions": 29,
+      "deletions": 1,
       "kind": "cleanup",
       "techs": [
         "TypeScript"
@@ -441,6 +494,8 @@
       "url": "https://github.com/securo-finance/securo/pull/1195",
       "number": 1195,
       "date": "2026-10-20",
+      "additions": 310,
+      "deletions": 31,
       "kind": "fix",
       "techs": [
         "Python"
@@ -453,6 +508,8 @@
       "url": "https://github.com/securo-finance/securo/pull/1190",
       "number": 1190,
       "date": "2026-10-20",
+      "additions": 33,
+      "deletions": 1,
       "kind": "feature",
       "techs": [
         "Python"
@@ -465,6 +522,8 @@
       "url": "https://github.com/all-contributors/cli/pull/531",
       "number": 531,
       "date": "2026-10-20",
+      "additions": 96,
+      "deletions": 9,
       "kind": "fix",
       "techs": [
         "JavaScript"
@@ -477,6 +536,8 @@
       "url": "https://github.com/reflex-dev/reflex/pull/7593",
       "number": 7593,
       "date": "2026-10-19",
+      "additions": 23,
+      "deletions": 9,
       "kind": "fix",
       "techs": [
         "Python"
@@ -489,6 +550,8 @@
       "url": "https://github.com/woocommerce/woocommerce/pull/69340",
       "number": 69340,
       "date": "2026-10-14",
+      "additions": 82,
+      "deletions": 6,
       "kind": "fix",
       "techs": [
         "PHP"
@@ -501,6 +564,8 @@
       "url": "https://github.com/SkriptLang/Skript/pull/8825",
       "number": 8825,
       "date": "2026-10-14",
+      "additions": 1,
+      "deletions": 1,
       "kind": "fix",
       "techs": [
         "Java"
@@ -513,6 +578,8 @@
       "url": "https://github.com/yusufaf/quizaroni/pull/50",
       "number": 50,
       "date": "2026-10-14",
+      "additions": 63,
+      "deletions": 6,
       "kind": "fix",
       "techs": [
         "TypeScript"
@@ -525,6 +592,8 @@
       "url": "https://github.com/reflex-dev/reflex/pull/7556",
       "number": 7556,
       "date": "2026-10-13",
+      "additions": 68,
+      "deletions": 0,
       "kind": "fix",
       "techs": [
         "Python"
@@ -537,6 +606,8 @@
       "url": "https://github.com/yusufaf/quizaroni/pull/51",
       "number": 51,
       "date": "2026-10-12",
+      "additions": 4,
+      "deletions": 2,
       "kind": "fix",
       "techs": [
         "TypeScript"
@@ -549,107 +620,86 @@
       "url": "https://github.com/temporalio/sdk-python/pull/1918",
       "number": 1918,
       "date": "2026-10-05",
+      "additions": 19,
+      "deletions": 0,
       "kind": "cleanup",
       "techs": [
         "Python"
-      ],
-      "auto": true
-    },
-    {
-      "repo": "YamlDotNet/YamlDotNet",
-      "title": "Fix IndexOutOfRangeException when applying a naming convention to an empty string",
-      "url": "https://github.com/YamlDotNet/YamlDotNet/pull/1128",
-      "number": 1128,
-      "date": "2026-09-15",
-      "kind": "fix",
-      "techs": [
-        "C#"
-      ],
-      "auto": true
-    },
-    {
-      "repo": "jberkel/SQLite.swift",
-      "title": "Fix recurring crash when Connection deinitializes",
-      "url": "https://github.com/jberkel/SQLite.swift/pull/1373",
-      "number": 1373,
-      "date": "2026-09-13",
-      "kind": "fix",
-      "techs": [
-        "Swift"
-      ],
-      "auto": true
-    },
-    {
-      "repo": "jberkel/SQLite.swift",
-      "title": "Fix invalid SQL for column-level CHECK constraints using range/BETWEEN expressions",
-      "url": "https://github.com/jberkel/SQLite.swift/pull/1371",
-      "number": 1371,
-      "date": "2026-09-13",
-      "kind": "fix",
-      "techs": [
-        "Swift"
-      ],
-      "auto": true
-    },
-    {
-      "repo": "Under-Research-Labs/CONTINUUM",
-      "title": "fix(http): handle malformed Content-Length and chunked Transfer-Encoding in dashboard and gateway (#522)",
-      "url": "https://github.com/Under-Research-Labs/CONTINUUM/pull/525",
-      "number": 525,
-      "date": "2026-09-05",
-      "kind": "fix",
-      "techs": [
-        "Python"
-      ],
-      "auto": true
-    },
-    {
-      "repo": "PyCalendar/icalendar",
-      "title": "ci: pin GitHub Action steps by commit hash",
-      "url": "https://github.com/PyCalendar/icalendar/pull/1688",
-      "number": 1688,
-      "date": "2026-09-02",
-      "kind": "cleanup",
-      "techs": [
-        "Python"
-      ],
-      "auto": true
-    },
-    {
-      "repo": "PyCalendar/icalendar",
-      "title": "Remove unreachable branches from vOrg.from_ical and vOrg.from_jcal",
-      "url": "https://github.com/PyCalendar/icalendar/pull/1643",
-      "number": 1643,
-      "date": "2026-08-07",
-      "kind": "cleanup",
-      "techs": [
-        "Python"
-      ],
-      "auto": true
-    },
-    {
-      "repo": "DefNotArham/YouTube-watch-party",
-      "title": "fix: add smooth auto-scroll to the chat panel",
-      "url": "https://github.com/DefNotArham/YouTube-watch-party/pull/9",
-      "number": 9,
-      "date": "2026-08-06",
-      "kind": "fix",
-      "techs": [
-        "TypeScript"
-      ],
-      "auto": true
-    },
-    {
-      "repo": "DefNotArham/YouTube-watch-party-",
-      "title": "fix: add smooth auto-scroll to the chat panel",
-      "url": "https://github.com/DefNotArham/YouTube-watch-party-/pull/9",
-      "number": 9,
-      "date": "2026-08-06",
-      "kind": "fix",
-      "techs": [
-        "TypeScript"
       ],
       "auto": true
     }
-  ]
+  ],
+  "ownerIds": {
+    "alibaba": 1961952,
+    "all-contributors": 46410174,
+    "anivar": 422943,
+    "anoopcodehack": 200717515,
+    "apache": 47359,
+    "Automattic": 887802,
+    "axios": 32372333,
+    "backstage": 72526453,
+    "bats-core": 32112113,
+    "benoitc": 14498,
+    "blnkfinance": 169335223,
+    "carlos-emr": 123763729,
+    "chatwoot": 23416667,
+    "commonmark": 8661225,
+    "console-rs": 97177645,
+    "davila7": 6216945,
+    "DefNotArham": 203848415,
+    "dfa1": 5798698,
+    "elastic": 6764390,
+    "eljulians": 12843626,
+    "gamekeepers": 151119872,
+    "getsentry": 1396951,
+    "grafana": 7195757,
+    "h3js": 208435796,
+    "ipfs": 10536621,
+    "jberkel": 18891,
+    "keploy": 92252339,
+    "kubestellar": 134407106,
+    "lingdojo": 240290321,
+    "lit": 18489846,
+    "lugia19": 21088033,
+    "LunarVagabond": 32611248,
+    "marcoroth": 6411752,
+    "mautic": 5257677,
+    "medusajs": 62591822,
+    "mercadona": 23740599,
+    "milvus-io": 51735404,
+    "modelcontextprotocol": 182288589,
+    "moov-io": 26097026,
+    "MuhammadNiazAli": 241714793,
+    "nivaas219": 293277475,
+    "openslop": 263258091,
+    "Pawansingh3889": 42340841,
+    "payloadcms": 62968818,
+    "PostHog": 60330232,
+    "PyCalendar": 267741567,
+    "qdrant": 73504361,
+    "r-lib": 22618716,
+    "rclone": 24937341,
+    "reductstore": 96732293,
+    "reflex-dev": 104714959,
+    "reticlehq": 298235407,
+    "Rohan-Shridhar": 187615922,
+    "royalpinto007": 97520428,
+    "sara-czasak": 217280993,
+    "securo-finance": 266559425,
+    "Shashank-H": 23478755,
+    "SkriptLang": 39464898,
+    "sraodev": 10720242,
+    "StellarCanary": 323909163,
+    "strapi": 19872173,
+    "supabase": 54469796,
+    "temporalio": 56493103,
+    "tenstorrent": 64161552,
+    "tj": 25254,
+    "Under-Research-Labs": 348305878,
+    "vitejs": 65625612,
+    "Vuepic": 84636073,
+    "woocommerce": 473596,
+    "YamlDotNet": 363509482,
+    "yusufaf": 47170410
+  }
 }

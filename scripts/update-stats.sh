@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Daily stats refresh: pull, regenerate lib/generated/stats.json, commit + push
-# if it changed. Vercel deploys on push. Sends ONE notification per run to
+# if it changed. The linked hosting services deploy on push. Sends ONE notification per run to
 # NOTIFY_WEBHOOK_URL (if set): the data summary plus the git result, or the error.
 #
 # Auth: GITHUB_TOKEN from .env is passed to git via an inline credential helper
@@ -35,7 +35,7 @@ export GITHUB_TOKEN NOTIFY_WEBHOOK_URL
 # POST a message to the webhook via node (keeps the URL, which may contain a
 # bot token, out of process arguments and logs).
 notify() {
-  [ -n "$NOTIFY_WEBHOOK_URL" ] || return 0
+  [ "${STATS_SILENT:-0}" != 1 ] && [ -n "$NOTIFY_WEBHOOK_URL" ] || return 0
   NOTIFY_TEXT="$1" node -e '
     const t = process.env.NOTIFY_TEXT
     fetch(process.env.NOTIFY_WEBHOOK_URL, { method: "POST", headers: { "content-type": "application/json" },
@@ -115,7 +115,7 @@ log "done: ${SHA:0:7}"
 
 REMOTE="$(git remote get-url origin | sed -e 's#\.git$##' -e 's#^git@github.com:#https://github.com/#')"
 notify "✅ Portfolio stats · $TODAY
-Pushed ${SHA:0:7} → Vercel deploying
+Pushed ${SHA:0:7} → deployment triggered
 $REMOTE/commit/${SHA:0:7}
 
 $BODY"
