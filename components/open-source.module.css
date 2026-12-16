@@ -1,0 +1,113 @@
+.section {
+  --add: #50ca70;
+  --remove: #ff716b;
+}
+:global([data-theme="light"]) .section { --add: #13853a; --remove: #c52e36; }
+.summary, .stack, .tooltip, .row, .meta, .diff, .blocks, .toggle, .filter {
+  display: flex;
+  align-items: center;
+}
+.summary { gap: 10px 14px; flex-wrap: wrap; margin-bottom: 16px; font-size: 13px; color: var(--text); }
+.avatar {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: var(--hover);
+  border: 1px solid var(--line);
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  flex: none;
+  font: 11px var(--font-mono), monospace;
+}
+.avatar img { width: 100%; height: 100%; object-fit: cover; }
+.stack a { position: relative; border-radius: 8px; background: var(--bg); }
+.stack a + a { margin-left: -4px; }
+.stack a:is(:hover,:focus-visible) { transform: translateY(-3px) scale(1.08); z-index: 1; }
+.tooltip {
+  position: absolute;
+  gap: 6px;
+  width: max-content;
+  left: 50%;
+  bottom: 100%;
+  transform: translate(-50%, 0);
+  background: var(--hover);
+  color: var(--ink);
+  padding: 6px 9px;
+  border-radius: 8px;
+  font: 10px/1.4 var(--font-mono), monospace;
+  pointer-events: none;
+  opacity: 0;
+  box-shadow: 0 4px 14px #0002;
+}
+.tooltip svg { color: #e6a20c; }
+.stack a:is(:hover,:focus-visible) .tooltip { opacity: 1; transform: translate(-50%, -7px); }
+.panel { background: var(--panel); padding: 6px; border-radius: 18px; }
+.panel[data-expanded="true"] .list {
+  max-height: 400px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--muted) transparent;
+}
+.list li + li { margin-top: 4px; }
+.row { gap: 12px; border-radius: 12px; padding: 8px 10px; }
+.row:is(:hover,:focus-visible) { background: var(--bg); outline-offset: -2px; }
+.body { min-width: 0; flex: 1; }
+.body h3 { font-size: 14px; letter-spacing: -.012em; line-height: 20px; }
+.body h3, .meta > span:first-child { white-space: nowrap; text-overflow: ellipsis; overflow: hidden; }
+.meta, .row time { color: var(--muted); font: 11px/17px var(--font-mono), monospace; }
+.meta, .diff { gap: 8px; }
+.diff { flex: none; color: var(--add); }
+.diff > span:nth-child(2) { color: var(--remove); }
+.blocks { gap: 1px; }
+.blocks i { width: 7px; height: 7px; border-radius: 1.5px; }
+.added { background: var(--add); }
+.removed { background: var(--remove); }
+.filter { gap: 10px; padding: 10px; margin-bottom: 6px; border-radius: 12px; background: var(--bg); font-size: 13px; color: var(--text); }
+.filter:focus-within { outline: 1px solid var(--green); }
+.filter input { min-width: 0; flex: 1; background: transparent; outline: none; color: var(--ink); }
+.empty { padding: 18px; font-size: 14px; text-align: center; color: var(--text); }
+.toggle { gap: 5px; margin-top: 4px; min-height: 44px; color: var(--text); font-size: 14px; }
+.toggle:hover { color: var(--ink); }
+.toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
+@media (max-width: 600px) {
+  .blocks { display: none; }
+  .body h3 { white-space: normal; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .row { gap: 10px; }
+  .stack a:nth-child(-n+5) .tooltip { left: 0; }
+  .stack a:nth-child(-n+5):is(:hover,:focus-visible) .tooltip { transform: translate(0, -7px); }
+  .stack a:nth-child(n+6) .tooltip { left: auto; right: 0; }
+  .stack a:nth-child(n+6):is(:hover,:focus-visible) .tooltip { transform: translate(0, -7px); }
+  .tooltip { max-width: 190px; overflow-wrap: anywhere; }
+  .filter input { font-size: 16px; }
+}
+@media (max-width: 370px) {
+  .row { padding-inline: 6px; gap: 7px; }
+  .row time, .meta { font-size: 10px; }
+  .meta, .diff { gap: 4px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .stack a, .toggle svg, .tooltip { transition: transform 170ms ease-out, opacity 140ms; }
+  .row { transition: background-color 160ms; }
+  .row .avatar { transition: transform 180ms; }
+  .row:is(:hover,:focus-visible) .avatar { transform: scale(1.08); }
+  .list li:nth-child(-n+10), .filter { animation: enter 240ms ease-out backwards; }
+  .panel { transition: background-color 180ms; }
+  @supports (animation-timeline: view()) {
+    .summary, .panel { animation: enter linear both; animation-timeline: view(); animation-range: entry 0% entry 25%; }
+    /* Follow the page in the preview and the list's own scrollport when expanded. */
+    .row:not(:focus-visible) {
+      animation: sharpen linear, sharpen linear reverse;
+      animation-timeline: view(block), view(block);
+      animation-range: entry 0% entry 100%, exit 0% exit 100%;
+    }
+  }
+  @keyframes sharpen {
+    from { filter: blur(3px); opacity: .35; }
+    to { filter: none; opacity: 1; }
+  }
+  @keyframes enter {
+    from { opacity: 0; translate: 0 7px; }
+    to { opacity: 1; translate: 0 0; }
+  }
+}

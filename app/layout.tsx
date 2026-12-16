@@ -1,15 +1,7 @@
 import './globals.css'
+import { xProfile } from '@/lib/portfolio'
 import { Geist, Geist_Mono } from 'next/font/google'
-import { Metadata } from 'next'
-import { contributions, packages } from '@/lib/data'
-
-// Rounded down to the nearest 10 so the description doesn't churn daily (87 → "80+").
-const prCount = `${Math.floor(contributions.length / 10) * 10}+`
-const packageCount = packages.length
-
-// Commit this build came from (Netlify sets COMMIT_REF), exposed as
-// <meta name="build"> so you can check what prod is running with curl.
-const buildRef = (process.env.COMMIT_REF ?? process.env.VERCEL_GIT_COMMIT_SHA ?? 'local').slice(0, 7)
+import type { Metadata } from 'next'
 
 const geist = Geist({
   subsets: ['latin'],
@@ -24,58 +16,20 @@ const mono = Geist_Mono({
 })
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vijaymisal.tech'
+const buildRef = (process.env.COMMIT_REF ?? process.env.VERCEL_GIT_COMMIT_SHA ?? 'local').slice(0, 7)
+
+const title = 'Vijay Misal — AI Engineer'
+const description = 'AI engineer at Loopr AI in Pune, India. Computer vision projects, work experience and open-source contributions.'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: {
-    default: 'Vijay Misal — AI Engineer',
-    template: '%s | Vijay Misal',
-  },
-  description:
-    `Vijay Misal is an AI engineer at Loopr AI who trains defect-detection models and builds full-stack TypeScript, React, and NestJS systems, with ${prCount} merged open-source pull requests to projects like Vite, axios, and Apache Superset and ${packageCount} published npm packages.`,
-  keywords: [
-    'Vijay Misal',
-    'AI Engineer',
-    'Software Engineer',
-    'Full-Stack Developer',
-    'React',
-    'Node.js',
-    'NestJS',
-    'TypeScript',
-    'Open Source Contributor',
-    'npm packages',
-    'Python',
-    'Go',
-    'Rust',
-    'n8n',
-    'Portfolio',
-    'Loopr AI',
-  ],
+  title,
+  description,
   authors: [{ name: 'Vijay Misal', url: siteUrl }],
-  creator: 'Vijay Misal',
-  robots: { index: true, follow: true },
   alternates: { canonical: '/' },
-  openGraph: {
-    type: 'website',
-    url: siteUrl,
-    title: 'Vijay Misal — AI Engineer',
-    description:
-      `AI engineer at Loopr AI. ${prCount} merged open-source PRs (Vite, axios, Apache Superset) and ${packageCount} npm packages.`,
-    siteName: 'Vijay Misal',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Vijay Misal — AI Engineer',
-    description:
-      `AI engineer at Loopr AI. ${prCount} merged open-source PRs and ${packageCount} npm packages.`,
-  },
-  other: {
-    'theme-color': '#faf8f5',
-    build: buildRef,
-  },
-  icons: {
-    icon: '/favicon.ico',
-  },
+  openGraph: { type: 'website', url: siteUrl, title, description, siteName: 'Vijay Misal' },
+  twitter: { card: 'summary_large_image', title, description },
+  other: { build: buildRef },
 }
 
 export default function RootLayout({
@@ -95,8 +49,9 @@ export default function RootLayout({
       { "@type": "CollegeOrUniversity", "name": "Vishwakarma Institute of Information Technology" },
       { "@type": "CollegeOrUniversity", "name": "Government Polytechnic, Solapur" }
     ],
-    "description": "Software engineer building full-stack TypeScript systems and automated workflows, and an active open-source contributor.",
+    "description": description,
     "sameAs": [
+      xProfile,
       "https://github.com/vjymisal0",
       "https://www.linkedin.com/in/vijaymisal/",
       "https://www.npmjs.com/~vjymisal0"
@@ -117,7 +72,10 @@ export default function RootLayout({
 
   return (
     <html lang="en" suppressHydrationWarning className={`${geist.variable} ${mono.variable}`}>
-      <body className={`${mono.className} bg-background text-foreground antialiased selection:bg-primary/30 selection:text-primary`}>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: `try { if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light' } catch {}` }} />
+      </head>
+      <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema).replace(/</g, '\\u003c') }} />
         {children}
       </body>

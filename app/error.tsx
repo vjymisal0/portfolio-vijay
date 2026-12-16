@@ -1,25 +1,24 @@
 'use client'
 
 import { useEffect } from 'react'
-import { Button } from '@/components/ui/button'
 
 export default function Error({
   error,
-  reset,
+  retry,
 }: {
   error: Error & { digest?: string }
-  reset: () => void
+  retry: () => void
 }) {
   useEffect(() => {
     console.error(error)
   }, [error])
 
   return (
-    <div className="h-screen flex flex-col items-center justify-center gap-4 bg-background text-foreground">
-      <p className="text-muted-foreground text-sm">Something went wrong.</p>
-      <Button variant="outline" size="sm" onClick={reset}>
+    <div className="min-h-screen flex flex-col items-center justify-center gap-4">
+      <p>Something went wrong.</p>
+      <button className="underline underline-offset-4" onClick={retry}>
         Try again
-      </Button>
+      </button>
     </div>
   )
 }

@@ -1,17 +1,20 @@
 # Stats automation (npm downloads + merged PRs)
 
-A daily job refreshes `lib/generated/stats.json`, commits it, and pushes to
-`master`. Netlify auto-deploys on push.
+The Oracle VM refreshes `lib/generated/stats.json` at 03:00 and 15:00 UTC
+(08:30 and 20:30 IST). Netlify deploys `master` to vijaymisal.tech.
 
-- `scripts/update-stats.mjs` (`npm run stats:update`) fetches:
-  - npm last-month downloads for every package in `lib/data.ts`
-  - your newly merged upstream PRs from the GitHub search API
-  It only writes `stats.json` when something changed (ignoring `updatedAt`),
-  so an unchanged day produces no commit.
-- `scripts/update-stats.sh` runs `git pull --rebase`, then the script above.
-  If `stats.json` changed, it commits only that file and pushes it.
-- `lib/data.ts` merges the JSON in at build time. Hand-written entries are
-  never rewritten by the script.
+- `scripts/update-stats.sh` pulls the latest code, runs `npm run stats:update`,
+  and commits and pushes only the stats file when its data changes.
+- `scripts/npm-downloads.mjs` sums daily npm counts from first publication
+  through yesterday UTC. The last 30 days include the final day. Requests
+  are spaced out, with retries for rate limits and server errors.
+- If any package lacks a complete daily series, the previous npm totals and
+  `npmThrough` date stay together. The run reports the affected packages.
+- `scripts/update-stats.mjs` also checks for newly merged public upstream PRs.
+  These can update independently. Hand-written entries stay in `lib/data.ts`.
+
+Run `node --test scripts/npm-downloads.test.mjs` for offline checks.
+Set `STATS_SILENT=1` when running the shell script to skip webhook delivery.
 
 ## 1. Create the GitHub token
 
@@ -71,10 +74,10 @@ The body is `{"content": "...", "text": "..."}`:
 
 ## 3a. Schedule with cron
 
-`crontab -e`, then add this line for daily at 03:00 (server time):
+`crontab -e`, then add this line on a server using UTC:
 
 ```cron
-0 3 * * * /bin/bash $HOME/portfolio-vijay/scripts/update-stats.sh >> $HOME/stats-cron.log 2>&1
+0 3,15 * * * /bin/bash $HOME/portfolio-vijay/scripts/update-stats.sh >> $HOME/stats-cron.log 2>&1
 ```
 
 The script adds the usual node paths and nvm itself. If node lives somewhere
@@ -122,5 +125,4 @@ before adding it.
 
 - `0`: success, whether or not anything changed.
 - non-zero: missing token, GitHub auth failure, search API error, or git
-  failure. A single npm package failing is *not* fatal; it keeps its previous
-  value and is listed in the summary.
+  failure. npm failures are reported in the summary and require a saved snapshot.
