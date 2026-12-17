@@ -60,8 +60,24 @@ header > a { font-weight: 550; letter-spacing: -.035em; }
 }
 .theme, .social { width: 32px; height: 32px; border-radius: 50%; color: var(--text); }
 .theme:hover, .social:hover { background: var(--panel); color: var(--ink); }
+.travel-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 16px;
+  mask-image: linear-gradient(
+    to bottom,
+    rgb(0 0 0 / 58%),
+    black 18%,
+    black calc(100% - min(36%, 152px)),
+    rgb(0 0 0 / 36%) calc(100% - 44px),
+    transparent
+  );
+}
 .profile {
-  margin-top: 64px;
+  position: relative;
+  margin-top: -60px;
+  padding-inline: clamp(0px, 10vw - 34px, 16px);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -244,7 +260,7 @@ kbd { font: 11px/20px var(--font-mono), monospace; margin-left: 5px; width: 20px
   .ranking li { grid-template-columns: minmax(0, 54%) 1fr 40px; gap: 6px; font-size: 12px; }
 }
 @media (max-width: 639px) {
-  .profile { margin-top: 40px; align-items: flex-start; flex-direction: column; }
+  .profile { align-items: flex-start; flex-direction: column; }
   h1 { font-size: 24px; }
   .identity { gap: 14px; }
   .byline { font-size: 13px; }

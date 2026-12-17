@@ -33,6 +33,16 @@ export default function Portfolio({ children }: { children: React.ReactNode }) {
       </header>
 
       <main>
+        <Image
+          className="travel-cover"
+          src="/kashmir.jpeg"
+          alt="Sunlight through the pines on a hillside in Kashmir, October 2026"
+          width={4000}
+          height={3000}
+          loading="eager"
+          unoptimized
+        />
+
         <div className="profile">
           <div className="identity">
             <div className="portrait">
