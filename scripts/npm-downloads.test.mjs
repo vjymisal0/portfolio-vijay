@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { packageDownloads, refreshPackages } from './npm-downloads.mjs'
+import { packageDownloads, refreshPackages, through } from './npm-downloads.mjs'
 
 function dailyRange(url) {
   const [, start, end, name] = url.match(/range\/(\d{4}-\d{2}-\d{2}):(\d{4}-\d{2}-\d{2})\/(.+)$/)
@@ -25,10 +25,7 @@ test('the rolling window includes the cutoff and spans range boundaries', async 
 })
 
 test('new scoped packages count only days since publication', async () => {
-  const stats = await packageDownloads('@user/pkg', undefined, '2026-12-15', url => {
-    if (url === 'https://registry.npmjs.org/@user%2Fpkg') return { time: { created: '2026-12-13T08:00:00Z' } }
-    return dailyRange(url)
-  })
+  const stats = await packageDownloads('@user/pkg', '2026-12-13', '2026-12-15', dailyRange)
   assert.deepEqual(stats, { monthlyDownloads: 3, allTimeDownloads: 3, firstPublished: '2026-12-13' })
 })
 
@@ -42,11 +39,66 @@ test('missing, duplicate and invalid daily counts are rejected', async () => {
   }
 })
 
+function registry(names, releases = {}) {
+  return url => {
+    if (url === 'https://registry.npmjs.org/-/user/vjymisal0/package') {
+      return Object.fromEntries(names.map(name => [name, 'write']))
+    }
+    if (url.includes('/downloads/')) return dailyRange(url)
+    const name = decodeURIComponent(url.split('/').at(-1))
+    return {
+      name, maintainers: [{ name: 'vjymisal0' }], time: { created: through },
+      'dist-tags': { latest: '1.0.0' }, versions: { '1.0.0': { description: 'New module' } },
+      repository: { url: 'git+https://github.com/vjymisal0/demo.git' },
+      ...releases[name],
+    }
+  }
+}
+
+test('discovers new public packages, rechecks missing names and skips inactive or pending releases', async () => {
+  const previous = { packages: { existing: {}, deprecated: {} } }
+  const read = registry(['@user/pkg', 'other', 'today', 'missing', 'deprecated'], {
+    deprecated: { versions: { '1.0.0': { deprecated: 'moved' } } },
+    other: { maintainers: [{ name: 'other' }] },
+    today: { time: { created: '2099-01-01' } },
+  })
+  const result = await refreshPackages(previous, url => {
+    if (url.endsWith('/missing')) throw Object.assign(new Error('not found'), { status: 404 })
+    return read(url)
+  }, async () => {})
+  assert.deepEqual(result.failed, [])
+  assert.deepEqual(Object.keys(result.packages), ['existing', '@user/pkg'])
+  assert.deepEqual(result.packages['@user/pkg'], {
+    monthlyDownloads: 1, allTimeDownloads: 1, firstPublished: through,
+    description: 'New module', repo: 'vjymisal0/demo',
+  })
+})
+
+test('failed discovery keeps the prior catalog and cutoff', async () => {
+  const previous = { packages: { a: { monthlyDownloads: 1 } }, npmThrough: '2026-12-01' }
+  const result = await refreshPackages(previous, registry([]))
+  assert.deepEqual(result, { ...previous, failed: ['discovery'] })
+})
+
+test('an unpublished package and a pending first download report do not block active packages', async () => {
+  const read = registry(['active', 'new'])
+  const previous = { packages: { active: {}, removed: {} } }
+  const result = await refreshPackages(previous, url => {
+    if (url.endsWith('/removed') || (url.includes('/downloads/') && url.endsWith('/new'))) {
+      throw Object.assign(new Error('not found'), { status: 404 })
+    }
+    return read(url)
+  }, async () => {})
+  assert.deepEqual(Object.keys(result.packages), ['active'])
+  assert.deepEqual(result.failed, [])
+})
+
 test('a failed package preserves the entire prior snapshot and date', async () => {
   const previous = { packages: { a: { monthlyDownloads: 1 }, b: { monthlyDownloads: 2 } }, npmThrough: '2026-12-01' }
-  const result = await refreshPackages(['a', 'b'], previous, name => {
-    if (name === 'b') throw new Error('simulated rate limit')
-    return { monthlyDownloads: 3 }
+  const read = registry(['a', 'b'])
+  const result = await refreshPackages(previous, url => {
+    if (url.includes('/downloads/') && url.endsWith('/b')) throw new Error('simulated rate limit')
+    return read(url)
   }, async () => {})
   assert.deepEqual(result, { ...previous, failed: ['b'] })
 })

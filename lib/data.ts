@@ -21,7 +21,13 @@ type GeneratedStats = {
   ownerIds?: Record<string, number>
   updatedAt: string
   npmThrough: string
-  packages: Record<string, { monthlyDownloads: number; allTimeDownloads?: number; firstPublished?: string }>
+  packages: Record<string, {
+    monthlyDownloads: number
+    allTimeDownloads: number
+    firstPublished: string
+    description?: string
+    repo?: string
+  }>
   contributions: Contribution[]
 }
 
@@ -1005,207 +1011,129 @@ export const packageGroups = {
     title: 'Developer tooling',
     blurb: 'Small CLIs and libraries that catch release, CI, and secret-leak mistakes before they ship, plus tooling for LLM prompts, MCP servers, and agent rules.',
   },
+  other: {
+    title: 'More packages',
+    blurb: 'Other tools and libraries I maintain on npm.',
+  },
 } as const
 
-const basePackages = [
-  {
-    name: 'blur-score',
+// Optional archive labels. The npm snapshot determines which packages appear.
+const packageDetails = new Map<string, { group: keyof typeof packageGroups; description?: string }>(Object.entries({
+  'blur-score': {
     group: 'vision',
     description: 'Detect how blurry an image is (0-1 sharpness score) using Laplacian variance analysis with Sharp.',
-    install: 'npm i blur-score',
-    npm: 'https://www.npmjs.com/package/blur-score',
-    github: 'https://github.com/vjymisal0/blur-score',
   },
-  {
-    name: 'exposure-score',
+  'exposure-score': {
     group: 'vision',
     description: 'Detect over- or under-exposed photos (0-1 score) using luminance histogram analysis.',
-    install: 'npm i exposure-score',
-    npm: 'https://www.npmjs.com/package/exposure-score',
-    github: 'https://github.com/vjymisal0/exposure-score',
   },
-  {
-    name: 'pan-card-validator',
+  'pan-card-validator': {
     group: 'india',
     description: 'Validate and parse Indian PAN (Permanent Account Number) card numbers with entity structure detection.',
-    install: 'npm i pan-card-validator',
-    npm: 'https://www.npmjs.com/package/pan-card-validator',
-    github: 'https://github.com/vjymisal0/pan-validator',
   },
-  {
-    name: 'gst-validator',
+  'gst-validator': {
     group: 'india',
     description: 'Validate and parse Indian GSTIN numbers with state code detection, checksum verification, and embedded PAN extraction.',
-    install: 'npm i gst-validator',
-    npm: 'https://www.npmjs.com/package/gst-validator',
-    github: 'https://github.com/vjymisal0/gstin-validate',
   },
-  {
-    name: 'exif-purge',
+  'exif-purge': {
     group: 'vision',
     description: 'Strip EXIF/GPS/IPTC metadata from images before upload or storage, with an optional read-only inspector.',
-    install: 'npm i exif-purge',
-    npm: 'https://www.npmjs.com/package/exif-purge',
-    github: 'https://github.com/vjymisal0/strip-exif',
   },
-  {
-    name: 'photo-hash',
+  'photo-hash': {
     group: 'vision',
     description: 'Detect near-duplicate photos using a perceptual difference hash (dHash), robust to resizing and recompression.',
-    install: 'npm i photo-hash',
-    npm: 'https://www.npmjs.com/package/photo-hash',
-    github: 'https://github.com/vjymisal0/photo-hash',
   },
-  {
-    name: '@vjymisal0/upi-link',
+  '@vjymisal0/upi-link': {
     group: 'india',
     description: 'Create and parse UPI payment deep links (upi://pay) with zero runtime dependencies.',
-    install: 'npm i @vjymisal0/upi-link',
-    npm: 'https://www.npmjs.com/package/@vjymisal0/upi-link',
-    github: 'https://github.com/vjymisal0/upi-link',
   },
-  {
-    name: 'glare-score',
+  'glare-score': {
     group: 'vision',
     description: 'Detect and quantify specular glare and flash reflection hotspots in documents and photos for KYC verification.',
-    install: 'npm i glare-score',
-    npm: 'https://www.npmjs.com/package/glare-score',
-    github: 'https://github.com/vjymisal0/glare-score',
   },
-  {
-    name: 'pkg-bin-doctor',
+  'pkg-bin-doctor': {
     group: 'devtools',
     description: 'Pre-publish CLI doctor that validates package.json bin entries, shebangs, and execution permissions.',
-    install: 'npm i pkg-bin-doctor',
-    npm: 'https://www.npmjs.com/package/pkg-bin-doctor',
-    github: 'https://github.com/vjymisal0/pkg-bin-doctor',
   },
-  {
-    name: 'contrast-score',
+  'contrast-score': {
     group: 'vision',
     description: 'Analyze document and photo contrast quality using Michelson contrast, RMS contrast, and luminance distribution.',
-    install: 'npm i contrast-score',
-    npm: 'https://www.npmjs.com/package/contrast-score',
-    github: 'https://github.com/vjymisal0/contrast-score',
   },
-  {
-    name: '@vjymisal0/aadhaar-mask',
+  '@vjymisal0/aadhaar-mask': {
     group: 'india',
     description: 'Zero-dependency, regulation-compliant Indian Aadhaar validator, Verhoeff checksum verifier, and 8-digit secure masker.',
-    install: 'npm i @vjymisal0/aadhaar-mask',
-    npm: 'https://www.npmjs.com/package/@vjymisal0/aadhaar-mask',
-    github: 'https://github.com/vjymisal0/aadhaar-mask',
   },
-  {
-    name: 'env-example-drift',
+  'env-example-drift': {
     group: 'devtools',
     description: 'Check that .env and .env.example contain the exact same variable definitions to prevent CI/CD runtime surprises.',
-    install: 'npm i env-example-drift',
-    npm: 'https://www.npmjs.com/package/env-example-drift',
-    github: 'https://github.com/vjymisal0/env-example-drift',
   },
-  {
-    name: 'shadow-score',
+  'shadow-score': {
     group: 'vision',
     description: 'Detect and quantify harsh directional shadows in document and face verification photos using Otsu luminance segmentation.',
-    install: 'npm i shadow-score',
-    npm: 'https://www.npmjs.com/package/shadow-score',
-    github: 'https://github.com/vjymisal0/shadow-score',
   },
-  {
-    name: 'todo-expiry',
+  'todo-expiry': {
     group: 'devtools',
     description: 'Zero-dependency CLI & CI tool that fails builds when dated TODO/FIXME comments expire.',
-    install: 'npm i todo-expiry',
-    npm: 'https://www.npmjs.com/package/todo-expiry',
-    github: 'https://github.com/vjymisal0/todo-expiry',
   },
-  {
-    name: 'upi-validator',
+  'upi-validator': {
     group: 'india',
     description: 'Zero-dependency Indian UPI ID (VPA) validator, parser, bank-handle verifier, and QR URI generator.',
-    install: 'npm i upi-validator',
-    npm: 'https://www.npmjs.com/package/upi-validator',
-    github: 'https://github.com/vjymisal0/upi-validator',
   },
-  {
-    name: 'rupee-words',
+  'rupee-words': {
     group: 'india',
     description: 'Convert numeric Indian Rupee amounts into English words with Indian numbering scale (Lakhs/Crores) and paise handling.',
-    install: 'npm i rupee-words',
-    npm: 'https://www.npmjs.com/package/rupee-words',
-    github: 'https://github.com/vjymisal0/rupee-words',
   },
-  {
-    name: 'skew-score',
+  'skew-score': {
     group: 'vision',
     description: 'Measure document and image tilt (-45° to +45°) using Radon projection profiles, for pre-OCR scanning and KYC ID checks.',
-    install: 'npm i skew-score',
-    npm: 'https://www.npmjs.com/package/skew-score',
-    github: 'https://github.com/vjymisal0/skew-score',
   },
-  {
-    name: 'ifsc-code-validator',
+  'ifsc-code-validator': {
     group: 'india',
     description: 'Zero-dependency validator, parser, and bank lookup for Indian IFSC (Indian Financial System Code) numbers.',
-    install: 'npm i ifsc-code-validator',
-    npm: 'https://www.npmjs.com/package/ifsc-code-validator',
-    github: 'https://github.com/vjymisal0/ifsc-code-validator',
   },
-  {
-    name: 'indian-vehicle-number',
+  'indian-vehicle-number': {
     group: 'india',
     description: 'Validate, parse, and format Indian vehicle registration numbers, including BH series, with zero runtime dependencies.',
-    install: 'npm i indian-vehicle-number',
-    npm: 'https://www.npmjs.com/package/indian-vehicle-number',
-    github: 'https://github.com/vjymisal0/indian-vehicle-number',
   },
-  {
-    name: 'inkwire',
+  'inkwire': {
     group: 'devtools',
     description: 'Hand-drawn text annotations, animated circuit/system maps, tilt cards, and step players for React.',
-    install: 'npm i inkwire',
-    npm: 'https://www.npmjs.com/package/inkwire',
-    github: 'https://github.com/vjymisal0/inkwire',
   },
-  {
-    name: 'mcp-tool-schema-lint',
+  'mcp-tool-schema-lint': {
     group: 'devtools',
     description: 'Lint MCP server tool definitions against the JSON Schema limits of Claude, OpenAI, and Gemini before they fail at runtime.',
-    install: 'npm i mcp-tool-schema-lint',
-    npm: 'https://www.npmjs.com/package/mcp-tool-schema-lint',
-    github: 'https://github.com/vjymisal0/mcp-tool-schema-lint',
   },
-  {
-    name: 'env-leak-guard',
+  'env-leak-guard': {
     group: 'devtools',
     description: 'Zero-dependency scanner that catches leaked API keys, tokens, and credentials in source, build output, and git staging.',
-    install: 'npm i env-leak-guard',
-    npm: 'https://www.npmjs.com/package/env-leak-guard',
-    github: 'https://github.com/vjymisal0/env-leak-guard',
   },
-  {
-    name: 'prompt-token-meter',
+  'prompt-token-meter': {
     group: 'devtools',
     description: 'Zero-dependency token estimator and budget calculator for OpenAI, Claude, and Gemini prompts, without WASM binaries.',
-    install: 'npm i prompt-token-meter',
-    npm: 'https://www.npmjs.com/package/prompt-token-meter',
-    github: 'https://github.com/vjymisal0/prompt-token-meter',
   },
-  {
-    name: '@vjymisal0/agentrules',
+  '@vjymisal0/agentrules': {
     group: 'devtools',
     description: 'Sync one set of AI context and rules files across Claude Code, Cursor, Copilot, Gemini, Windsurf, and custom agents.',
-    install: 'npm i @vjymisal0/agentrules',
-    npm: 'https://www.npmjs.com/package/@vjymisal0/agentrules',
-    github: 'https://github.com/vjymisal0/agentrules',
   },
-] as const
+  'ocr-ready': { group: 'vision' },
+  'india-bank-holidays': { group: 'india' },
+  'git-pathlint': { group: 'devtools' },
+  rowglance: { group: 'devtools' },
+  'rowglance-json': { group: 'devtools' },
+}))
 
-export const packages = basePackages.flatMap(p => {
-  const counts = stats.packages[p.name]
-  if (!counts || counts.allTimeDownloads == null) return []
-  return [{ ...p, monthlyDownloads: counts.monthlyDownloads, allTimeDownloads: counts.allTimeDownloads }]
+export const packages = Object.entries(stats.packages).map(([name, counts]) => {
+  const details = packageDetails.get(name)
+  return {
+    name,
+    npm: 'https://www.npmjs.com/package/' + name,
+    install: 'npm i ' + name,
+    group: details?.group ?? 'other',
+    description: details?.description ?? counts.description,
+    github: counts.repo ? 'https://github.com/' + counts.repo : undefined,
+    monthlyDownloads: counts.monthlyDownloads,
+    allTimeDownloads: counts.allTimeDownloads,
+  }
 })
 
 // The most-starred repos among `contributions`, snapshotted 2026-10-28 via
