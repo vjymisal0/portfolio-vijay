@@ -3,6 +3,13 @@ export const email = 'misalvijay153@gmail.com'
 export const github = 'https://github.com/vjymisal0'
 export const linkedin = 'https://www.linkedin.com/in/vijaymisal/'
 
+export const chatgptPost = {
+  title: 'I tried ChatGPT the day after it launched',
+  url: '/writing/the-day-after-chatgpt',
+  date: '2026-12-17',
+  dateLabel: '17 Dec 2026',
+}
+
 export const roles = [
   {
     title: 'AI Engineer',

@@ -1,0 +1,84 @@
+.back, .image span, .byline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.back { font-size: 14px; color: var(--text); letter-spacing: normal; }
+.back:hover { color: var(--ink); }
+.post { margin-top: clamp(32px, 6vw, 64px); }
+.byline { color: var(--muted); font: 12px/1.6 var(--font-mono), monospace; }
+.byline span { color: var(--green); }
+.post h1 {
+  margin: 14px 0 32px;
+  font-size: clamp(30px, 5vw, 42px);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.post p {
+  margin-top: 20px;
+  font-size: clamp(16px, 2vw, 17px);
+  line-height: 1.8;
+  color: color-mix(in srgb, var(--ink) 62%, var(--text));
+}
+.brand {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  vertical-align: middle;
+  width: 1.55em;
+  height: 1.55em;
+  margin: -.18em .04em 0;
+  border-radius: 7px;
+  background: color-mix(in srgb, currentColor 11%, var(--bg));
+  color: var(--green);
+}
+.brand[data-brand="linkedin"] { color: #63afff; }
+.brand[data-brand="claude"] { color: #f49872; }
+:global([data-theme="light"]) .brand[data-brand="linkedin"] { color: #0a66c2; }
+:global([data-theme="light"]) .brand[data-brand="claude"] { color: #b34924; }
+.brand > svg { font-size: 1.12em; }
+.label {
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  bottom: calc(100% + 5px);
+  translate: -50% 0;
+  white-space: nowrap;
+  padding: 5px 6px;
+  border-radius: 7px;
+  background: var(--ink);
+  color: var(--bg);
+  font: 500 12px/1.4 var(--font-body), sans-serif;
+  opacity: 0;
+  pointer-events: none;
+  user-select: none;
+}
+.brand[data-brand="claude"] .label { left: 0; translate: 0 0; }
+.brand:is(:hover, :focus-visible) .label { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) {
+  .brand > svg, .label { transition: transform 160ms ease-out, opacity 140ms; }
+  .brand:is(:hover, :focus-visible) > svg { transform: scale(1.1); }
+  .brand:not(:hover, :focus-visible) .label { transform: translateY(3px); }
+}
+.post blockquote {
+  margin-block: 24px;
+  padding-left: 18px;
+  border-left: 2px solid var(--green);
+  font: 14px/1.75 var(--font-mono), monospace;
+}
+.post figure { margin-block: 32px; }
+.image { display: block; position: relative; border-radius: 12px; }
+.image img { width: 100%; height: auto; border-radius: inherit; border: 1px solid var(--line); }
+.image span, .post figcaption { font-size: 12px; }
+.image span {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  gap: 4px;
+  padding: 4px 8px;
+  color: white;
+  background: #000b;
+  border-radius: 6px;
+}
+.image:hover span { background: black; }
+.post figcaption { color: var(--muted); margin-top: 9px; }

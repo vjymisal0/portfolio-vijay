@@ -147,6 +147,23 @@ details + details { margin-top: 24px; }
 }
 [data-theme="light"] .project-mark { color: color-mix(in srgb, var(--accent) 65%, black); }
 .project p { margin-top: 4px; color: var(--text); font-size: 13px; line-height: 1.5; }
+.post-link {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 6px 14px;
+  min-height: 44px;
+}
+.post-link span { font-weight: 500; }
+.post-link time { font: 12px var(--font-mono), monospace; color: var(--muted); }
+.post-link svg { color: var(--muted); }
+.post-link:hover span { text-decoration: underline; text-underline-offset: 4px; }
+.post-link:hover svg { color: var(--green); }
+@media (max-width: 520px) {
+  .post-link { grid-template-columns: 1fr auto; }
+  .post-link time { grid-area: 2 / 1; }
+  .post-link svg { grid-area: 1 / 2; }
+}
 footer { margin-top: 72px; padding: 22px 0 32px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
 .results {
   background: var(--bg);

@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
 import { ArrowUpRight, Moon, Search, Sun } from 'lucide-react'
-import { contributions, email, github, linkedin, projects, xProfile } from '@/lib/portfolio'
+import { chatgptPost, contributions, email, github, linkedin, projects, xProfile } from '@/lib/portfolio'
 
 export function ThemeToggle() {
   const [light, setLight] = useState(false)
@@ -66,6 +66,8 @@ const destinations = [
   { name: 'Projects', url: '#builds' },
   { name: 'Open source', url: '#oss' },
   { name: 'Developer analytics', url: '#analytics' },
+  { name: 'Writing', url: '#writing' },
+  { name: chatgptPost.title, url: chatgptPost.url },
   { name: 'Email Vijay', url: 'mailto:' + email },
   { name: 'GitHub', url: github },
   { name: 'X @me_vijay07', url: xProfile },
