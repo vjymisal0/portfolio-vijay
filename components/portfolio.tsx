@@ -33,15 +33,23 @@ export default function Portfolio({ children }: { children: React.ReactNode }) {
       </header>
 
       <main>
-        <Image
-          className="travel-cover"
-          src="/kashmir.jpeg"
-          alt="Sunlight through the pines on a hillside in Kashmir, October 2026"
-          width={4000}
-          height={3000}
-          loading="eager"
-          unoptimized
-        />
+        <picture>
+          <source
+            type="image/webp"
+            srcSet="/kashmir-640.webp 640w, /kashmir-960.webp 960w, /kashmir-1280.webp 1280w"
+            sizes="(max-width: 680px) calc(100vw - 40px), 640px"
+          />
+          <Image
+            className="travel-cover"
+            src="/kashmir.jpeg"
+            alt="Sunlight through the pines on a hillside in Kashmir, October 2026"
+            width={4000}
+            height={3000}
+            loading="eager"
+            fetchPriority="high"
+            unoptimized
+          />
+        </picture>
 
         <div className="profile">
           <div className="identity">
