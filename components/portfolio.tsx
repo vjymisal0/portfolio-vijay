@@ -5,7 +5,7 @@ import Image from 'next/image'
 import { Aperture, ArrowRight, ArrowUp, ArrowUpRight, Braces, ChevronDown, Gauge, ImageMinus, Landmark, Mail, MessagesSquare } from 'lucide-react'
 import { FaGithub, FaLinkedin, FaNpm } from 'react-icons/fa'
 import { FaXTwitter } from 'react-icons/fa6'
-import { contributions, email, github, linkedin, projects, roles, xProfile } from '@/lib/portfolio'
+import { chatgptPost, contributions, email, github, linkedin, projects, roles, xProfile } from '@/lib/portfolio'
 import { Clock, QuickLinks, ThemeToggle } from '@/components/controls'
 
 const icons = { focus: Aperture, chat: MessagesSquare, photo: ImageMinus, meter: Gauge, schema: Braces, bank: Landmark }
@@ -33,6 +33,24 @@ export default function Portfolio({ children }: { children: React.ReactNode }) {
       </header>
 
       <main>
+        <picture>
+          <source
+            type="image/webp"
+            srcSet="/kashmir-640.webp 640w, /kashmir-960.webp 960w, /kashmir-1280.webp 1280w"
+            sizes="(max-width: 680px) calc(100vw - 40px), 640px"
+          />
+          <Image
+            className="travel-cover"
+            src="/kashmir.jpeg"
+            alt="Sunlight through the pines on a hillside in Kashmir, October 2026"
+            width={4000}
+            height={3000}
+            loading="eager"
+            fetchPriority="high"
+            unoptimized
+          />
+        </picture>
+
         <div className="profile">
           <div className="identity">
             <div className="portrait">
@@ -117,6 +135,15 @@ export default function Portfolio({ children }: { children: React.ReactNode }) {
         </section>
 
         {children}
+
+        <section id="writing" aria-label="Writing">
+          <h2><span>Writing</span></h2>
+          <a className="post-link" href={chatgptPost.url}>
+            <span>{chatgptPost.title}</span>
+            <time dateTime={chatgptPost.date}>{chatgptPost.dateLabel}</time>
+            <ArrowRight size={15} aria-hidden="true" />
+          </a>
+        </section>
       </main>
 
       <footer>

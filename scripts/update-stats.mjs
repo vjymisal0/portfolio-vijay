@@ -50,15 +50,12 @@ function sliceBlock(src, startMarker) {
 
 async function readDataTs() {
   const src = await readFile(DATA_TS, 'utf8')
-  const pkgBlock = sliceBlock(src, 'const basePackages = [')
-  const packageNames = [...pkgBlock.matchAll(/^\s*name:\s*'([^']+)'/gm)].map((m) => m[1])
   const contribBlock = sliceBlock(src, 'const handContributions')
   const handUrls = new Set([...contribBlock.matchAll(/url:\s*'([^']+)'/g)].map((m) => m[1]))
   const kindBlock = src.slice(src.indexOf('export type Kind'), src.indexOf('\n', src.indexOf('export type Kind')))
   const kinds = [...kindBlock.matchAll(/'([a-z-]+)'/g)].map((m) => m[1])
-  if (!packageNames.length) throw new FatalError('No package names found in lib/data.ts')
   if (!kinds.length) throw new FatalError('No Kind union found in lib/data.ts')
-  return { packageNames, handUrls, kinds }
+  return { handUrls, kinds }
 }
 
 // --- GitHub ---
@@ -132,12 +129,14 @@ async function searchMergedPRs() {
 async function main() {
   if (!GITHUB_TOKEN) throw new FatalError('GITHUB_TOKEN is not set (see .env.example)')
 
-  const { packageNames, handUrls, kinds } = await readDataTs()
+  const { handUrls, kinds } = await readDataTs()
   const prev = existsSync(STATS_JSON)
     ? JSON.parse(await readFile(STATS_JSON, 'utf8'))
     : { updatedAt: null, packages: {}, contributions: [] }
 
-  const { packages, npmThrough, failed } = await refreshPackages(packageNames, prev)
+  const { packages, npmThrough, failed } = await refreshPackages(prev)
+  const packageNames = Object.keys(packages)
+  const newPackages = packageNames.filter(name => !Object.hasOwn(prev.packages, name))
   const pkgUpdated = packageNames.filter(name =>
     packages[name]?.monthlyDownloads !== prev.packages[name]?.monthlyDownloads
   ).length
@@ -254,6 +253,7 @@ async function main() {
   const body = [
     `📦 npm (30d): ${fmt(totalDownloads)}${prevTotal ? ` (${delta(totalDownloads - prevTotal)})` : ''} · ${pkgUpdated}/${packageNames.length} pkgs changed`,
     `📦 npm (all time): ${fmt(allTimeTotal)}`,
+    newPackages.length ? `New npm packages: ${newPackages.join(', ')}` : null,
     ups.length ? `▲ ${ups.map(([n, d]) => `${n} ${delta(d)}`).join(', ')}` : null,
     downs.length ? `▼ ${downs.map(([n, d]) => `${n} ${delta(d)}`).join(', ')}` : null,
     failed.length ? `⚠️ npm fetch failed (kept complete previous snapshot): ${failed.join(', ')}` : null,

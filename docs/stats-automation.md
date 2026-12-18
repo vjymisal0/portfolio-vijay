@@ -5,6 +5,11 @@ The Oracle VM refreshes `lib/generated/stats.json` at 03:00 and 15:00 UTC
 
 - `scripts/update-stats.sh` pulls the latest code, runs `npm run stats:update`,
   and commits and pushes only the stats file when its data changes.
+- Each run reads the public npm account list for `vjymisal0` and verifies
+  maintainers and deprecation status against the latest package release.
+  New packages appear after their publication day ends in UTC and npm
+  provides counts. The archive uses the registry description and repository
+  for new entries. A custom category or description in `lib/data.ts` is optional.
 - `scripts/npm-downloads.mjs` sums daily npm counts from first publication
   through yesterday UTC. The last 30 days include the final day. Requests
   are spaced out, with retries for rate limits and server errors.

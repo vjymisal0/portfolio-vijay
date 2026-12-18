@@ -32,6 +32,7 @@ export default function Projects() {
           const items = packages
             .filter((p) => p.group === id)
             .sort((a, b) => b.monthlyDownloads - a.monthlyDownloads)
+          if (!items.length) return null
           return (
             <section key={id} aria-labelledby={`pkg-${id}`}>
               <CollapsibleSection
@@ -53,9 +54,9 @@ export default function Projects() {
                     <p className="text-xs font-body leading-relaxed text-muted-foreground">{pkg.description}</p>
                     <div className="mt-auto flex items-center justify-between gap-3">
                       <code className="truncate rounded bg-foreground/5 px-2 py-1 text-[11px] font-mono text-muted-foreground">{pkg.install}</code>
-                      <a href={pkg.github} target="_blank" rel="noopener noreferrer" className="inline-flex shrink-0 items-center gap-1 text-[11px] text-muted-foreground hover:text-primary">
+                      {pkg.github && <a href={pkg.github} target="_blank" rel="noopener noreferrer" className="inline-flex shrink-0 items-center gap-1 text-[11px] text-muted-foreground hover:text-primary">
                         <FaGithub className="h-3 w-3" /> Code
-                      </a>
+                      </a>}
                     </div>
                   </div>
                 ))}
