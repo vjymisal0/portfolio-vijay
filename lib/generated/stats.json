@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-17T14:40:02.406Z",
-  "npmThrough": "2026-12-16",
+  "updatedAt": "2026-12-18T03:02:21.273Z",
+  "npmThrough": "2026-12-17",
   "packages": {
     "blur-score": {
-      "monthlyDownloads": 730,
+      "monthlyDownloads": 729,
       "firstPublished": "2026-08-03",
       "allTimeDownloads": 2386,
       "description": "Detect how blurry an image is (0-1 sharpness score) using Laplacian variance",
       "repo": "vjymisal0/blur-score"
     },
     "exposure-score": {
-      "monthlyDownloads": 800,
+      "monthlyDownloads": 799,
       "firstPublished": "2026-08-03",
       "allTimeDownloads": 2174,
       "description": "Detect over- or under-exposed photos (0-1 score) using luminance histogram analysis",
@@ -24,35 +24,35 @@
       "repo": "vjymisal0/pan-card-validator"
     },
     "gst-validator": {
-      "monthlyDownloads": 710,
+      "monthlyDownloads": 709,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 1842,
       "description": "Validate and parse Indian GSTIN numbers, including checksum verification and the embedded PAN",
       "repo": "vjymisal0/gst-validator"
     },
     "exif-purge": {
-      "monthlyDownloads": 705,
+      "monthlyDownloads": 695,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 1996,
       "description": "Strip EXIF/GPS/IPTC metadata from images before upload or storage, with an optional read-only inspector",
       "repo": "vjymisal0/exif-purge"
     },
     "photo-hash": {
-      "monthlyDownloads": 749,
+      "monthlyDownloads": 747,
       "firstPublished": "2026-09-16",
       "allTimeDownloads": 2022,
       "description": "Detect near-duplicate photos using a perceptual difference hash (dHash) - robust to resizing and recompression",
       "repo": "vjymisal0/photo-hash"
     },
     "@vjymisal0/upi-link": {
-      "monthlyDownloads": 711,
+      "monthlyDownloads": 706,
       "firstPublished": "2026-09-17",
       "allTimeDownloads": 1952,
       "description": "Create and parse UPI payment deep links with zero runtime dependencies.",
       "repo": "vjymisal0/upi-link"
     },
     "glare-score": {
-      "monthlyDownloads": 798,
+      "monthlyDownloads": 795,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1937,
       "description": "Detect and quantify specular glare and flash reflection hotspots in images. Optimized for pre-OCR document scanning, KYC ID card verification, and photo quality pipelines.",
@@ -66,7 +66,7 @@
       "repo": "vjymisal0/pkg-bin-doctor"
     },
     "contrast-score": {
-      "monthlyDownloads": 742,
+      "monthlyDownloads": 740,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1900,
       "description": "Quantifies image and document contrast quality using Michelson contrast, RMS contrast, and luminance histogram distribution via Sharp. Optimized for pre-OCR document scanning and KYC verification.",
@@ -80,7 +80,7 @@
       "repo": "vjymisal0/aadhaar-mask"
     },
     "env-example-drift": {
-      "monthlyDownloads": 666,
+      "monthlyDownloads": 665,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1342,
       "description": "Check that .env and .env.example contain the same variable names.",
@@ -101,56 +101,56 @@
       "repo": "vjymisal0/todo-expiry"
     },
     "upi-validator": {
-      "monthlyDownloads": 774,
+      "monthlyDownloads": 771,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1813,
       "description": "Zero-dependency, ultra-fast Indian UPI ID (VPA) validator, bank handle recognizer, and NPCI upi://pay deep link intent URL builder and parser.",
       "repo": "vjymisal0/upi-validator"
     },
     "rupee-words": {
-      "monthlyDownloads": 664,
+      "monthlyDownloads": 663,
       "firstPublished": "2026-09-15",
       "allTimeDownloads": 1494,
       "description": "Zero-dependency, ultra-fast Indian Rupee & numbering system converter for GST invoices, cheques, and financial applications.",
       "repo": "vjymisal0/rupee-words"
     },
     "skew-score": {
-      "monthlyDownloads": 774,
+      "monthlyDownloads": 773,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 1377,
       "description": "Quantifies document and image tilt/skew angle (-45° to +45°) using Radon projection profile analysis via Sharp. Optimized for pre-OCR document scanning, KYC ID verification, and receipt processing.",
       "repo": "vjymisal0/skew-score"
     },
     "ifsc-code-validator": {
-      "monthlyDownloads": 648,
+      "monthlyDownloads": 646,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 1069,
       "description": "Zero-dependency validator, parser, and bank lookup for Indian IFSC (Indian Financial System Code) numbers.",
       "repo": "vjymisal0/ifsc-code-validator"
     },
     "indian-vehicle-number": {
-      "monthlyDownloads": 451,
+      "monthlyDownloads": 449,
       "firstPublished": "2026-10-02",
       "allTimeDownloads": 883,
       "description": "Validate, parse and format Indian vehicle registration numbers (including BH series) with zero runtime dependencies.",
       "repo": "vjymisal0/indian-vehicle-number"
     },
     "inkwire": {
-      "monthlyDownloads": 670,
+      "monthlyDownloads": 669,
       "firstPublished": "2026-10-01",
       "allTimeDownloads": 1257,
       "description": "Hand-drawn text annotations, animated circuit/system maps, tilt cards and step players for React.",
       "repo": "vjymisal0/inkwire"
     },
     "mcp-tool-schema-lint": {
-      "monthlyDownloads": 556,
+      "monthlyDownloads": 555,
       "firstPublished": "2026-09-30",
       "allTimeDownloads": 1170,
       "description": "Lint MCP server tool definitions against the JSON Schema limits of Claude, OpenAI and Gemini before they fail at runtime.",
       "repo": "vjymisal0/mcp-tool-schema-lint"
     },
     "env-leak-guard": {
-      "monthlyDownloads": 777,
+      "monthlyDownloads": 776,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 1303,
       "description": "Blazing fast zero-dependency scanner to detect leaked API keys, tokens, credentials, and database secrets in source code, build outputs, and git staging.",
@@ -164,7 +164,7 @@
       "repo": "vjymisal0/prompt-token-meter"
     },
     "@vjymisal0/agentrules": {
-      "monthlyDownloads": 477,
+      "monthlyDownloads": 476,
       "firstPublished": "2026-09-25",
       "allTimeDownloads": 854,
       "description": "Universal AI context and rules synchronizer for Claude Code, Cursor, Copilot, Gemini, Windsurf, and custom agents.",
