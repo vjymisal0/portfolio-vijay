@@ -17,6 +17,7 @@ const mono = Geist_Mono({
 })
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vijaymisal.tech'
+const buildRef = (process.env.COMMIT_REF ?? process.env.VERCEL_GIT_COMMIT_SHA ?? 'local').slice(0, 7)
 
 const title = 'Vijay Misal — AI Engineer'
 const description = 'AI engineer at Loopr AI in Pune, India. Computer vision projects, work experience and open-source contributions.'
@@ -29,6 +30,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/' },
   openGraph: { type: 'website', url: siteUrl, title, description, siteName: 'Vijay Misal' },
   twitter: { card: 'summary_large_image', title, description },
+  other: { build: buildRef },
 }
 
 export default function RootLayout({
